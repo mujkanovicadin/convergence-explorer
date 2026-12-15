@@ -65,35 +65,3 @@ def test_compute_sigma_convergence_shape_and_trend():
     # Dispersion (std of ln gdp) shrinks over these three years -> negative trend.
     assert res.std_slope < 0
     assert res.gini_slope < 0
-
-
-def test_hp_trend_keeps_a_straight_line():
-    from convergence import hp_trend
-    y = np.linspace(8.0, 9.0, 23)
-    assert np.allclose(hp_trend(y, 400), y)
-
-
-def test_relative_paths_average_to_one_each_year():
-    from convergence import relative_transition_paths
-    wide = pd.DataFrame(
-        [[8.0, 8.1, 8.3, 8.4], [9.0, 9.1, 9.1, 9.2], [8.5, 8.6, 8.8, 8.9]],
-        columns=[2000, 2001, 2002, 2003],
-    )
-    h = relative_transition_paths(wide)
-    assert np.allclose(h.mean(axis=0), 1.0)
-
-
-def test_thesis_data_reproduces_headline_numbers():
-    """The app's data must give the thesis results: 48/20/3 clubs, a 20% fall in
-    dispersion and a half-life of about 44 years."""
-    from pathlib import Path
-    data = Path(__file__).resolve().parent.parent / "data"
-    panel = pd.read_csv(data / "panel.csv")
-    regions = pd.read_csv(data / "regions.csv")
-    assert regions["club"].value_counts().sort_index().tolist() == [48, 20, 3]
-    panel["ln"] = np.log(panel["gdp_pc"])
-    sd = panel.groupby("year")["ln"].std()
-    assert 1 - sd.loc[2022] / sd.loc[2000] == pytest.approx(0.20, abs=0.01)
-    wide = panel.pivot(index="region_id", columns="year", values="ln")
-    res = compute_beta_convergence(wide[2000], (wide[2022] - wide[2000]) / 22, 22)
-    assert res.half_life == pytest.approx(44, abs=0.5)

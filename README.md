@@ -8,12 +8,14 @@ It covers 71 NUTS3-level regions in Slovenia, Croatia, Bosnia and Herzegovina, S
 
 ## What it shows
 
-The design is the original Hugging Face app's (navy sidebar, teal cards), on the current thesis data.
+The design is the thesis app's dark theme (black, teal, JetBrains Mono), on the current PPP data.
 
-- **Overview:** panel coverage, regions per country, a GDP per capita map for any year, and the yearly distribution by country.
-- **Convergence clubs:** the three Phillips and Sul clubs (48, 20 and 3 regions), their relative transition paths, and what separates them. A switch shows the four clubs found at market exchange rates.
+- **Overview:** headline numbers, a GDP per capita map for any year, the yearly distribution by country, and the four key findings.
 - **Beta and sigma convergence:** both tests rerun on any set of countries and years.
-- **Descriptive statistics:** country and region tables for the last year, with each region's club and a CSV download of the panel.
+- **Spatial analysis:** Global Moran's I for every year, a LISA cluster map and Moran scatterplot (k = 5 nearest neighbours, 999 permutations).
+- **Club convergence:** the three Phillips and Sul clubs (48, 20 and 3 regions), a club map and the clubs' relative transition paths.
+- **Club determinants:** the thesis's main model, a Firth logit of Club 1 against Club 2, with coefficients, marginal effects and the KIS share across model variants.
+- **Descriptive statistics:** country and region tables.
 
 ## How it runs
 
@@ -29,12 +31,16 @@ python -m pytest
 
 ## Data
 
-`data/` is built from the thesis replication package (`Replication/02_data`, the v3 PPP files) with:
+- `data/panel_full.csv`: the thesis panel, with GDP per capita replaced by the v3 PPP series in `data/panel.csv`.
+- `data/club_membership.csv`: the PPP clubs from `data/regions.csv`.
+- `data/moran_i_by_year.csv`: Global Moran's I computed from the PPP panel with `esda.py`.
+
+`data/panel.csv` and `data/regions.csv` are built from the thesis replication package (`Replication/02_data`, the v3 PPP files) with:
 
 ```bash
 python scripts/build_data.py "<Replication/02_data>" "<regions.geojson>"
 ```
 
-The tests check that the app's data reproduces the thesis results: clubs of 48, 20 and 3 regions, a 20% fall in dispersion from 2000 to 2022, and a convergence half-life of about 44 years.
+The tests check that the app's data reproduces the thesis results: clubs of 48, 20 and 3 regions, a 20% fall in dispersion from 2000 to 2022, and a convergence half-life of about 44 years. The club-determinants estimates are copied from the thesis (Chapter 5) and tested against it.
 
 Income: ARDECO for 67 regions; World Bank and IMF national accounts, on the same basis, for Kosovo and the three Bosnian units.

@@ -94,32 +94,3 @@ def compute_sigma_convergence(df: pd.DataFrame, year_col: str, log_gdp_col: str,
         std_slope=slope_s, std_intercept=int_s, std_p=p_s,
         gini_slope=slope_g, gini_intercept=int_g, gini_p=p_g,
     )
-
-
-def hp_trend(y, lam: float = 400.0) -> np.ndarray:
-    """Hodrick-Prescott trend of one series.
-
-    Solves (I + lam * D'D) tau = y, with D the second-difference matrix.
-    The thesis uses lam = 400 on annual log income before the Phillips and Sul
-    log t test, so that is the default here.
-    """
-    y = np.asarray(y, dtype=float)
-    n = len(y)
-    if n < 3:
-        return y.copy()
-    d = np.zeros((n - 2, n))
-    for i in range(n - 2):
-        d[i, i:i + 3] = [1.0, -2.0, 1.0]
-    return np.linalg.solve(np.eye(n) + lam * d.T @ d, y)
-
-
-def relative_transition_paths(wide_log: pd.DataFrame, lam: float = 400.0) -> pd.DataFrame:
-    """Phillips and Sul relative transition paths.
-
-    wide_log: one row per region, one column per year, values ln income.
-    Each region's series is HP-filtered, then divided by the cross-section
-    mean of the filtered series in that year: h_it = x_it / mean_i(x_it).
-    A path at 1.0 is the panel average; club members share a path.
-    """
-    trend = wide_log.apply(lambda row: pd.Series(hp_trend(row.values, lam), index=row.index), axis=1)
-    return trend / trend.mean(axis=0)

@@ -1,0 +1,72 @@
+region_name,country,nuts_id,f_club2000,club_label,gdppc_2000,mean_gdppc_2000_2022
+Federacija Bosna i Hercegovina,Bosnia and Herzegovina,BA01,1.0,Club 1,6045.69,9760.616086956523
+Republika Srpska,Bosnia and Herzegovina,BA02,1.0,Club 1,5503.62,9201.46695652174
+Brčko,Bosnia and Herzegovina,BA03,1.0,Club 1,6945.88,10582.61304347826
+Bjelovarsko-bilogorska županija,Croatia,HR021,1.0,Club 1,11533.09,14678.60043478261
+Virovitičko-podravska županija,Croatia,HR022,2.0,Club 2,11166.75,13069.48391304348
+Požeško-slavonska županija,Croatia,HR023,2.0,Club 2,11283.72,13140.926521739131
+Brodsko-posavska županija,Croatia,HR024,2.0,Club 2,9909.72,12398.990434782607
+Osječko-baranjska županija,Croatia,HR025,1.0,Club 1,12289.05,16739.592173913043
+Vukovarsko-srijemska županija,Croatia,HR026,1.0,Club 1,9457.07,12998.739565217391
+Karlovačka županija,Croatia,HR027,2.0,Club 2,12023.44,16039.432173913043
+Sisačko-moslavačka županija,Croatia,HR028,2.0,Club 2,14043.81,15918.473913043477
+Primorsko-goranska zupanija,Croatia,HR031,1.0,Club 1,21208.15,25634.195652173912
+Licko-senjska zupanija,Croatia,HR032,1.0,Club 1,12503.34,17479.932608695653
+Zadarska zupanija,Croatia,HR033,1.0,Club 1,12202.64,17637.31695652174
+Sibensko-kninska zupanija,Croatia,HR034,1.0,Club 1,11514.8,16472.303913043477
+Splitsko-dalmatinska zupanija,Croatia,HR035,1.0,Club 1,13282.52,16904.196086956523
+Istarska zupanija,Croatia,HR036,1.0,Club 1,21492.5,26776.754347826085
+Dubrovacko-neretvanska zupanija,Croatia,HR037,1.0,Club 1,14696.39,20998.154782608697
+Grad Zagreb,Croatia,HR050,1.0,Club 1,25555.66,37283.031739130434
+Međimurska županija,Croatia,HR061,1.0,Club 1,12385.74,17398.977391304346
+Varaždinska županija,Croatia,HR062,1.0,Club 1,13679.23,18077.843913043478
+Koprivničko-križevačka županija,Croatia,HR063,2.0,Club 2,16400.99,17376.497826086958
+Krapinsko-zagorska županija,Croatia,HR064,2.0,Club 2,11266.9,13862.876521739132
+Zagrebačka županija,Croatia,HR065,1.0,Club 1,12078.42,16351.118695652172
+Crna Gora,Montenegro,ME00,1.0,Club 1,10009.75,13645.818695652175
+Vardarski,North Macedonia,MK001,1.0,Club 1,6793.95,11436.125652173914
+Istocen,North Macedonia,MK002,1.0,Club 1,6496.82,10213.543043478261
+Jugozapaden,North Macedonia,MK003,1.0,Club 1,7314.54,8822.598260869565
+Jugoistocen,North Macedonia,MK004,1.0,Club 1,7269.31,11854.452173913045
+Pelagoniski,North Macedonia,MK005,2.0,Club 2,10062.76,11884.641304347826
+Poloski,North Macedonia,MK006,3.0,Club 3,4484.01,5572.489565217392
+Severoistocen,North Macedonia,MK007,2.0,Club 2,5652.62,6698.170434782609
+Skopski,North Macedonia,MK008,1.0,Club 1,12595.15,16471.949130434783
+Београдска област,Serbia,RS110,1.0,Club 1,10523.01,21575.286956521737
+Западнобачка област,Serbia,RS121,2.0,Club 2,7045.03,9852.17608695652
+Јужнобанатска област,Serbia,RS122,1.0,Club 1,7492.48,11179.397391304348
+Јужнобачка област,Serbia,RS123,1.0,Club 1,11325.63,16277.08652173913
+Севернобанатска област,Serbia,RS124,2.0,Club 2,7289.24,10479.794782608695
+Севернобачка област,Serbia,RS125,1.0,Club 1,7263.92,11332.880434782608
+Средњобанатска област,Serbia,RS126,1.0,Club 1,8373.71,11844.278260869567
+Сремска област,Serbia,RS127,1.0,Club 1,6873.12,10931.009999999998
+Златиборска област,Serbia,RS211,1.0,Club 1,5403.51,9135.026956521739
+Колубарска област,Serbia,RS212,1.0,Club 1,5783.52,9128.195652173914
+Мачванска област,Serbia,RS213,2.0,Club 2,5219.45,7753.005652173913
+Моравичка област,Serbia,RS214,1.0,Club 1,7587.97,10767.008695652174
+Поморавска област,Serbia,RS215,2.0,Club 2,6084.89,8705.181739130434
+Расинска област,Serbia,RS216,2.0,Club 2,7231.87,8152.595217391305
+Рашка област,Serbia,RS217,3.0,Club 3,4678.17,7004.664782608696
+Шумадијска област,Serbia,RS218,1.0,Club 1,5344.46,9644.961304347828
+Борска област,Serbia,RS221,1.0,Club 1,6739.09,12174.956956521739
+Браничевска област,Serbia,RS222,2.0,Club 2,6824.21,10511.004347826087
+Зајечарска област,Serbia,RS223,2.0,Club 2,6046.49,7280.9404347826085
+Јабланичка област,Serbia,RS224,2.0,Club 2,5188.84,6361.670869565217
+Нишавска област,Serbia,RS225,2.0,Club 2,7177.11,10102.660869565218
+Пиротска област,Serbia,RS226,1.0,Club 1,5402.55,9515.19
+Подунавска област,Serbia,RS227,2.0,Club 2,4697.5,6322.7373913043475
+Пчињска област,Serbia,RS228,3.0,Club 3,6810.8,6384.289565217391
+Топличка област,Serbia,RS229,1.0,Club 1,5193.14,6836.63347826087
+Pomurska,Slovenia,SI031,1.0,Club 1,15623.44,19157.25
+Podravska,Slovenia,SI032,1.0,Club 1,18278.71,23463.858695652172
+Koroska,Slovenia,SI033,1.0,Club 1,18808.76,22612.170869565216
+Savinjska,Slovenia,SI034,1.0,Club 1,20104.73,25660.313043478258
+Zasavska,Slovenia,SI035,2.0,Club 2,15875.92,16764.539130434783
+Posavska,Slovenia,SI036,1.0,Club 1,18854.02,23512.833478260873
+Jugovzhodna Slovenija,Slovenia,SI037,1.0,Club 1,21906.1,27555.783043478263
+Primorsko-notranjska,Slovenia,SI038,1.0,Club 1,18117.94,20802.622173913045
+Osrednjeslovenska,Slovenia,SI041,1.0,Club 1,30876.01,40610.57869565218
+Gorenjska,Slovenia,SI042,1.0,Club 1,19593.1,24433.62652173913
+Goriska,Slovenia,SI043,1.0,Club 1,21554.91,26126.291739130433
+Obalno-kraska,Slovenia,SI044,1.0,Club 1,23520.99,28808.770434782607
+Kosovo,Kosovo,XK00,1.0,Club 1,5166.44,6974.3
