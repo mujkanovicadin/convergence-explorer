@@ -17,7 +17,7 @@
 <body>
 <div id="root">
   <div id="loading">
-    <h1>Convergence explorer</h1>
+    <h1>Convergence for Whom?</h1>
     <p>Loading the app in your browser. The first visit takes 10 to 20 seconds; later visits are faster.</p>
   </div>
 </div>
@@ -26,16 +26,12 @@ import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build
 const files = ["app.py", "convergence.py", "data/panel.csv", "data/regions.csv", "data/regions.geojson"];
 mount(
   {
-    requirements: ["plotly", "scipy"],
+    requirements: ["plotly>=5.24", "scipy"],
     entrypoint: "app.py",
     files: Object.fromEntries(files.map((f) => [f, { url: "./" + f }])),
     streamlitConfig: {
       "client.toolbarMode": "viewer",
       "theme.base": "light",
-      "theme.primaryColor": "#181715",
-      "theme.backgroundColor": "#ffffff",
-      "theme.secondaryBackgroundColor": "#e8e8e3",
-      "theme.textColor": "#181715",
     },
   },
   document.getElementById("root"),

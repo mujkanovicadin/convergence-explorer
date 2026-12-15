@@ -8,11 +8,12 @@ It covers 71 NUTS3-level regions in Slovenia, Croatia, Bosnia and Herzegovina, S
 
 ## What it shows
 
-- **Overview:** income by region on a map for any year, and by country over time.
+The design is the original Hugging Face app's (navy sidebar, teal cards), on the current thesis data.
+
+- **Overview:** panel coverage, regions per country, a GDP per capita map for any year, and the yearly distribution by country.
 - **Convergence clubs:** the three Phillips and Sul clubs (48, 20 and 3 regions), their relative transition paths, and what separates them. A switch shows the four clubs found at market exchange rates.
-- **Region profile:** one region's income, rank, club and path against its club.
 - **Beta and sigma convergence:** both tests rerun on any set of countries and years.
-- **Data:** the panel and region table as CSV downloads.
+- **Descriptive statistics:** country and region tables for the last year, with each region's club and a CSV download of the panel.
 
 ## How it runs
 
