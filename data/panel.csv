@@ -1,0 +1,1634 @@
+region_id,region_name,country,year,gdp_pc
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2000,6045.69
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2001,6162.69
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2002,6459.74
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2003,6724.58
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2004,7085.52
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2005,7301.91
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2006,7731.98
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2007,8309.48
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2008,8913.82
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2009,8825.78
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2010,9184.87
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2011,9430.83
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2012,9670.3
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2013,10095.16
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2014,10506.65
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2015,11172.05
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2016,11409.04
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2017,11946.0
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2018,12600.4
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2019,13105.29
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2020,12888.19
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2021,14072.84
+BA01,Federacija Bosna i Hercegovina,Bosnia and Herzegovina,2022,14851.36
+BA02,Republika Srpska,Bosnia and Herzegovina,2000,5503.62
+BA02,Republika Srpska,Bosnia and Herzegovina,2001,5611.1
+BA02,Republika Srpska,Bosnia and Herzegovina,2002,5880.38
+BA02,Republika Srpska,Bosnia and Herzegovina,2003,6121.89
+BA02,Republika Srpska,Bosnia and Herzegovina,2004,6760.52
+BA02,Republika Srpska,Bosnia and Herzegovina,2005,7356.23
+BA02,Republika Srpska,Bosnia and Herzegovina,2006,7942.92
+BA02,Republika Srpska,Bosnia and Herzegovina,2007,8451.38
+BA02,Republika Srpska,Bosnia and Herzegovina,2008,9089.89
+BA02,Republika Srpska,Bosnia and Herzegovina,2009,8903.37
+BA02,Republika Srpska,Bosnia and Herzegovina,2010,8931.54
+BA02,Republika Srpska,Bosnia and Herzegovina,2011,9187.34
+BA02,Republika Srpska,Bosnia and Herzegovina,2012,9045.84
+BA02,Republika Srpska,Bosnia and Herzegovina,2013,9336.93
+BA02,Republika Srpska,Bosnia and Herzegovina,2014,9242.72
+BA02,Republika Srpska,Bosnia and Herzegovina,2015,9599.98
+BA02,Republika Srpska,Bosnia and Herzegovina,2016,10710.18
+BA02,Republika Srpska,Bosnia and Herzegovina,2017,11184.89
+BA02,Republika Srpska,Bosnia and Herzegovina,2018,11706.14
+BA02,Republika Srpska,Bosnia and Herzegovina,2019,12186.39
+BA02,Republika Srpska,Bosnia and Herzegovina,2020,11984.2
+BA02,Republika Srpska,Bosnia and Herzegovina,2021,13086.37
+BA02,Republika Srpska,Bosnia and Herzegovina,2022,13809.92
+BA03,Brčko,Bosnia and Herzegovina,2000,6945.88
+BA03,Brčko,Bosnia and Herzegovina,2001,7081.1
+BA03,Brčko,Bosnia and Herzegovina,2002,7420.9
+BA03,Brčko,Bosnia and Herzegovina,2003,7726.87
+BA03,Brčko,Bosnia and Herzegovina,2004,8892.37
+BA03,Brčko,Bosnia and Herzegovina,2005,9286.94
+BA03,Brčko,Bosnia and Herzegovina,2006,8782.14
+BA03,Brčko,Bosnia and Herzegovina,2007,9707.68
+BA03,Brčko,Bosnia and Herzegovina,2008,9810.97
+BA03,Brčko,Bosnia and Herzegovina,2009,9907.95
+BA03,Brčko,Bosnia and Herzegovina,2010,9988.91
+BA03,Brčko,Bosnia and Herzegovina,2011,10633.89
+BA03,Brčko,Bosnia and Herzegovina,2012,10772.67
+BA03,Brčko,Bosnia and Herzegovina,2013,11350.69
+BA03,Brčko,Bosnia and Herzegovina,2014,12057.76
+BA03,Brčko,Bosnia and Herzegovina,2015,13282.77
+BA03,Brčko,Bosnia and Herzegovina,2016,11404.72
+BA03,Brčko,Bosnia and Herzegovina,2017,11770.68
+BA03,Brčko,Bosnia and Herzegovina,2018,11928.68
+BA03,Brčko,Bosnia and Herzegovina,2019,13040.82
+BA03,Brčko,Bosnia and Herzegovina,2020,12824.55
+BA03,Brčko,Bosnia and Herzegovina,2021,14003.12
+BA03,Brčko,Bosnia and Herzegovina,2022,14778.04
+HR021,Bjelovarsko-bilogorska županija,Croatia,2000,11533.09
+HR021,Bjelovarsko-bilogorska županija,Croatia,2001,12100.17
+HR021,Bjelovarsko-bilogorska županija,Croatia,2002,13045.68
+HR021,Bjelovarsko-bilogorska županija,Croatia,2003,13096.49
+HR021,Bjelovarsko-bilogorska županija,Croatia,2004,13467.41
+HR021,Bjelovarsko-bilogorska županija,Croatia,2005,13288.32
+HR021,Bjelovarsko-bilogorska županija,Croatia,2006,14739.76
+HR021,Bjelovarsko-bilogorska županija,Croatia,2007,14332.76
+HR021,Bjelovarsko-bilogorska županija,Croatia,2008,15982.21
+HR021,Bjelovarsko-bilogorska županija,Croatia,2009,15197.39
+HR021,Bjelovarsko-bilogorska županija,Croatia,2010,13743.36
+HR021,Bjelovarsko-bilogorska županija,Croatia,2011,13690.62
+HR021,Bjelovarsko-bilogorska županija,Croatia,2012,13064.96
+HR021,Bjelovarsko-bilogorska županija,Croatia,2013,13270.46
+HR021,Bjelovarsko-bilogorska županija,Croatia,2014,13489.22
+HR021,Bjelovarsko-bilogorska županija,Croatia,2015,14048.3
+HR021,Bjelovarsko-bilogorska županija,Croatia,2016,14998.35
+HR021,Bjelovarsko-bilogorska županija,Croatia,2017,15328.9
+HR021,Bjelovarsko-bilogorska županija,Croatia,2018,16337.59
+HR021,Bjelovarsko-bilogorska županija,Croatia,2019,16662.05
+HR021,Bjelovarsko-bilogorska županija,Croatia,2020,16416.45
+HR021,Bjelovarsko-bilogorska županija,Croatia,2021,19421.04
+HR021,Bjelovarsko-bilogorska županija,Croatia,2022,20353.23
+HR022,Virovitičko-podravska županija,Croatia,2000,11166.75
+HR022,Virovitičko-podravska županija,Croatia,2001,12162.47
+HR022,Virovitičko-podravska županija,Croatia,2002,12602.04
+HR022,Virovitičko-podravska županija,Croatia,2003,13035.03
+HR022,Virovitičko-podravska županija,Croatia,2004,13015.83
+HR022,Virovitičko-podravska županija,Croatia,2005,12773.38
+HR022,Virovitičko-podravska županija,Croatia,2006,14377.59
+HR022,Virovitičko-podravska županija,Croatia,2007,14769.44
+HR022,Virovitičko-podravska županija,Croatia,2008,14513.18
+HR022,Virovitičko-podravska županija,Croatia,2009,12802.73
+HR022,Virovitičko-podravska županija,Croatia,2010,11977.35
+HR022,Virovitičko-podravska županija,Croatia,2011,12302.37
+HR022,Virovitičko-podravska županija,Croatia,2012,11771.88
+HR022,Virovitičko-podravska županija,Croatia,2013,11703.27
+HR022,Virovitičko-podravska županija,Croatia,2014,10933.51
+HR022,Virovitičko-podravska županija,Croatia,2015,11228.99
+HR022,Virovitičko-podravska županija,Croatia,2016,11954.63
+HR022,Virovitičko-podravska županija,Croatia,2017,12446.08
+HR022,Virovitičko-podravska županija,Croatia,2018,13527.56
+HR022,Virovitičko-podravska županija,Croatia,2019,14309.48
+HR022,Virovitičko-podravska županija,Croatia,2020,13754.67
+HR022,Virovitičko-podravska županija,Croatia,2021,16314.23
+HR022,Virovitičko-podravska županija,Croatia,2022,17155.67
+HR023,Požeško-slavonska županija,Croatia,2000,11283.72
+HR023,Požeško-slavonska županija,Croatia,2001,11773.28
+HR023,Požeško-slavonska županija,Croatia,2002,12094.16
+HR023,Požeško-slavonska županija,Croatia,2003,13211.18
+HR023,Požeško-slavonska županija,Croatia,2004,13743.09
+HR023,Požeško-slavonska županija,Croatia,2005,13775.75
+HR023,Požeško-slavonska županija,Croatia,2006,13613.56
+HR023,Požeško-slavonska županija,Croatia,2007,13955.84
+HR023,Požeško-slavonska županija,Croatia,2008,14265.3
+HR023,Požeško-slavonska županija,Croatia,2009,12892.52
+HR023,Požeško-slavonska županija,Croatia,2010,12581.42
+HR023,Požeško-slavonska županija,Croatia,2011,12390.42
+HR023,Požeško-slavonska županija,Croatia,2012,11765.19
+HR023,Požeško-slavonska županija,Croatia,2013,11971.18
+HR023,Požeško-slavonska županija,Croatia,2014,11450.75
+HR023,Požeško-slavonska županija,Croatia,2015,11780.62
+HR023,Požeško-slavonska županija,Croatia,2016,12320.18
+HR023,Požeško-slavonska županija,Croatia,2017,12831.09
+HR023,Požeško-slavonska županija,Croatia,2018,13925.59
+HR023,Požeško-slavonska županija,Croatia,2019,14811.24
+HR023,Požeško-slavonska županija,Croatia,2020,13953.83
+HR023,Požeško-slavonska županija,Croatia,2021,15424.41
+HR023,Požeško-slavonska županija,Croatia,2022,16426.99
+HR024,Brodsko-posavska županija,Croatia,2000,9909.72
+HR024,Brodsko-posavska županija,Croatia,2001,10516.03
+HR024,Brodsko-posavska županija,Croatia,2002,10989.17
+HR024,Brodsko-posavska županija,Croatia,2003,11295.71
+HR024,Brodsko-posavska županija,Croatia,2004,11900.78
+HR024,Brodsko-posavska županija,Croatia,2005,11319.55
+HR024,Brodsko-posavska županija,Croatia,2006,12000.86
+HR024,Brodsko-posavska županija,Croatia,2007,12431.25
+HR024,Brodsko-posavska županija,Croatia,2008,13111.05
+HR024,Brodsko-posavska županija,Croatia,2009,11976.8
+HR024,Brodsko-posavska županija,Croatia,2010,11349.23
+HR024,Brodsko-posavska županija,Croatia,2011,11468.26
+HR024,Brodsko-posavska županija,Croatia,2012,11140.34
+HR024,Brodsko-posavska županija,Croatia,2013,11151.46
+HR024,Brodsko-posavska županija,Croatia,2014,10960.13
+HR024,Brodsko-posavska županija,Croatia,2015,11454.42
+HR024,Brodsko-posavska županija,Croatia,2016,12116.88
+HR024,Brodsko-posavska županija,Croatia,2017,12960.8
+HR024,Brodsko-posavska županija,Croatia,2018,13859.19
+HR024,Brodsko-posavska županija,Croatia,2019,15049.93
+HR024,Brodsko-posavska županija,Croatia,2020,14483.68
+HR024,Brodsko-posavska županija,Croatia,2021,16328.19
+HR024,Brodsko-posavska županija,Croatia,2022,17403.35
+HR025,Osječko-baranjska županija,Croatia,2000,12289.05
+HR025,Osječko-baranjska županija,Croatia,2001,12651.83
+HR025,Osječko-baranjska županija,Croatia,2002,13805.6
+HR025,Osječko-baranjska županija,Croatia,2003,13914.57
+HR025,Osječko-baranjska županija,Croatia,2004,14756.73
+HR025,Osječko-baranjska županija,Croatia,2005,15549.15
+HR025,Osječko-baranjska županija,Croatia,2006,16488.9
+HR025,Osječko-baranjska županija,Croatia,2007,18329.41
+HR025,Osječko-baranjska županija,Croatia,2008,18803.88
+HR025,Osječko-baranjska županija,Croatia,2009,17355.46
+HR025,Osječko-baranjska županija,Croatia,2010,16313.07
+HR025,Osječko-baranjska županija,Croatia,2011,16365.18
+HR025,Osječko-baranjska županija,Croatia,2012,15711.15
+HR025,Osječko-baranjska županija,Croatia,2013,15955.82
+HR025,Osječko-baranjska županija,Croatia,2014,15823.25
+HR025,Osječko-baranjska županija,Croatia,2015,16418.43
+HR025,Osječko-baranjska županija,Croatia,2016,17302.82
+HR025,Osječko-baranjska županija,Croatia,2017,17658.35
+HR025,Osječko-baranjska županija,Croatia,2018,17909.77
+HR025,Osječko-baranjska županija,Croatia,2019,18886.19
+HR025,Osječko-baranjska županija,Croatia,2020,18644.22
+HR025,Osječko-baranjska županija,Croatia,2021,21382.51
+HR025,Osječko-baranjska županija,Croatia,2022,22695.28
+HR026,Vukovarsko-srijemska županija,Croatia,2000,9457.07
+HR026,Vukovarsko-srijemska županija,Croatia,2001,9945.27
+HR026,Vukovarsko-srijemska županija,Croatia,2002,10575.02
+HR026,Vukovarsko-srijemska županija,Croatia,2003,11232.14
+HR026,Vukovarsko-srijemska županija,Croatia,2004,11559.95
+HR026,Vukovarsko-srijemska županija,Croatia,2005,11994.98
+HR026,Vukovarsko-srijemska županija,Croatia,2006,13449.8
+HR026,Vukovarsko-srijemska županija,Croatia,2007,13335.15
+HR026,Vukovarsko-srijemska županija,Croatia,2008,14209.81
+HR026,Vukovarsko-srijemska županija,Croatia,2009,13015.79
+HR026,Vukovarsko-srijemska županija,Croatia,2010,12098.65
+HR026,Vukovarsko-srijemska županija,Croatia,2011,12236.9
+HR026,Vukovarsko-srijemska županija,Croatia,2012,11642.81
+HR026,Vukovarsko-srijemska županija,Croatia,2013,11852.95
+HR026,Vukovarsko-srijemska županija,Croatia,2014,11571.24
+HR026,Vukovarsko-srijemska županija,Croatia,2015,12175.96
+HR026,Vukovarsko-srijemska županija,Croatia,2016,12899.71
+HR026,Vukovarsko-srijemska županija,Croatia,2017,13670.67
+HR026,Vukovarsko-srijemska županija,Croatia,2018,14705.92
+HR026,Vukovarsko-srijemska županija,Croatia,2019,15802.25
+HR026,Vukovarsko-srijemska županija,Croatia,2020,15576.22
+HR026,Vukovarsko-srijemska županija,Croatia,2021,17468.62
+HR026,Vukovarsko-srijemska županija,Croatia,2022,18494.13
+HR027,Karlovačka županija,Croatia,2000,12023.44
+HR027,Karlovačka županija,Croatia,2001,14020.9
+HR027,Karlovačka županija,Croatia,2002,14704.03
+HR027,Karlovačka županija,Croatia,2003,14223.19
+HR027,Karlovačka županija,Croatia,2004,14164.61
+HR027,Karlovačka županija,Croatia,2005,14896.63
+HR027,Karlovačka županija,Croatia,2006,16323.11
+HR027,Karlovačka županija,Croatia,2007,17544.1
+HR027,Karlovačka županija,Croatia,2008,17492.79
+HR027,Karlovačka županija,Croatia,2009,15717.38
+HR027,Karlovačka županija,Croatia,2010,15176.38
+HR027,Karlovačka županija,Croatia,2011,15477.37
+HR027,Karlovačka županija,Croatia,2012,14989.13
+HR027,Karlovačka županija,Croatia,2013,15347.35
+HR027,Karlovačka županija,Croatia,2014,15222.49
+HR027,Karlovačka županija,Croatia,2015,15839.53
+HR027,Karlovačka županija,Croatia,2016,16702.27
+HR027,Karlovačka županija,Croatia,2017,17074.93
+HR027,Karlovačka županija,Croatia,2018,16989.82
+HR027,Karlovačka županija,Croatia,2019,17268.19
+HR027,Karlovačka županija,Croatia,2020,16962.98
+HR027,Karlovačka županija,Croatia,2021,19648.02
+HR027,Karlovačka županija,Croatia,2022,21098.3
+HR028,Sisačko-moslavačka županija,Croatia,2000,14043.81
+HR028,Sisačko-moslavačka županija,Croatia,2001,13664.33
+HR028,Sisačko-moslavačka županija,Croatia,2002,13604.72
+HR028,Sisačko-moslavačka županija,Croatia,2003,13771.82
+HR028,Sisačko-moslavačka županija,Croatia,2004,13838.74
+HR028,Sisačko-moslavačka županija,Croatia,2005,14839.25
+HR028,Sisačko-moslavačka županija,Croatia,2006,16829.37
+HR028,Sisačko-moslavačka županija,Croatia,2007,15391.89
+HR028,Sisačko-moslavačka županija,Croatia,2008,16579.28
+HR028,Sisačko-moslavačka županija,Croatia,2009,16568.03
+HR028,Sisačko-moslavačka županija,Croatia,2010,16544.39
+HR028,Sisačko-moslavačka županija,Croatia,2011,16623.5
+HR028,Sisačko-moslavačka županija,Croatia,2012,16661.28
+HR028,Sisačko-moslavačka županija,Croatia,2013,15432.34
+HR028,Sisačko-moslavačka županija,Croatia,2014,14826.3
+HR028,Sisačko-moslavačka županija,Croatia,2015,15705.39
+HR028,Sisačko-moslavačka županija,Croatia,2016,15651.0
+HR028,Sisačko-moslavačka županija,Croatia,2017,16071.25
+HR028,Sisačko-moslavačka županija,Croatia,2018,16865.41
+HR028,Sisačko-moslavačka županija,Croatia,2019,17702.53
+HR028,Sisačko-moslavačka županija,Croatia,2020,16056.01
+HR028,Sisačko-moslavačka županija,Croatia,2021,18841.06
+HR028,Sisačko-moslavačka županija,Croatia,2022,20013.2
+HR031,Primorsko-goranska zupanija,Croatia,2000,21208.15
+HR031,Primorsko-goranska zupanija,Croatia,2001,20387.78
+HR031,Primorsko-goranska zupanija,Croatia,2002,20517.72
+HR031,Primorsko-goranska zupanija,Croatia,2003,22464.1
+HR031,Primorsko-goranska zupanija,Croatia,2004,22506.91
+HR031,Primorsko-goranska zupanija,Croatia,2005,24539.99
+HR031,Primorsko-goranska zupanija,Croatia,2006,25724.46
+HR031,Primorsko-goranska zupanija,Croatia,2007,25870.32
+HR031,Primorsko-goranska zupanija,Croatia,2008,27678.44
+HR031,Primorsko-goranska zupanija,Croatia,2009,25757.97
+HR031,Primorsko-goranska zupanija,Croatia,2010,25221.61
+HR031,Primorsko-goranska zupanija,Croatia,2011,25746.79
+HR031,Primorsko-goranska zupanija,Croatia,2012,26248.18
+HR031,Primorsko-goranska zupanija,Croatia,2013,25624.58
+HR031,Primorsko-goranska zupanija,Croatia,2014,25926.37
+HR031,Primorsko-goranska zupanija,Croatia,2015,26161.45
+HR031,Primorsko-goranska zupanija,Croatia,2016,26939.44
+HR031,Primorsko-goranska zupanija,Croatia,2017,28099.75
+HR031,Primorsko-goranska zupanija,Croatia,2018,28648.27
+HR031,Primorsko-goranska zupanija,Croatia,2019,27877.95
+HR031,Primorsko-goranska zupanija,Croatia,2020,24844.61
+HR031,Primorsko-goranska zupanija,Croatia,2021,29412.72
+HR031,Primorsko-goranska zupanija,Croatia,2022,32178.94
+HR032,Licko-senjska zupanija,Croatia,2000,12503.34
+HR032,Licko-senjska zupanija,Croatia,2001,12751.61
+HR032,Licko-senjska zupanija,Croatia,2002,15000.98
+HR032,Licko-senjska zupanija,Croatia,2003,18005.57
+HR032,Licko-senjska zupanija,Croatia,2004,22821.45
+HR032,Licko-senjska zupanija,Croatia,2005,17896.21
+HR032,Licko-senjska zupanija,Croatia,2006,18257.7
+HR032,Licko-senjska zupanija,Croatia,2007,17143.29
+HR032,Licko-senjska zupanija,Croatia,2008,18986.53
+HR032,Licko-senjska zupanija,Croatia,2009,16957.9
+HR032,Licko-senjska zupanija,Croatia,2010,15864.12
+HR032,Licko-senjska zupanija,Croatia,2011,15795.1
+HR032,Licko-senjska zupanija,Croatia,2012,15093.01
+HR032,Licko-senjska zupanija,Croatia,2013,15584.15
+HR032,Licko-senjska zupanija,Croatia,2014,15519.69
+HR032,Licko-senjska zupanija,Croatia,2015,16187.23
+HR032,Licko-senjska zupanija,Croatia,2016,16912.93
+HR032,Licko-senjska zupanija,Croatia,2017,17917.46
+HR032,Licko-senjska zupanija,Croatia,2018,18387.33
+HR032,Licko-senjska zupanija,Croatia,2019,19286.61
+HR032,Licko-senjska zupanija,Croatia,2020,18730.74
+HR032,Licko-senjska zupanija,Croatia,2021,22427.83
+HR032,Licko-senjska zupanija,Croatia,2022,24007.67
+HR033,Zadarska zupanija,Croatia,2000,12202.64
+HR033,Zadarska zupanija,Croatia,2001,13384.12
+HR033,Zadarska zupanija,Croatia,2002,14216.45
+HR033,Zadarska zupanija,Croatia,2003,16142.39
+HR033,Zadarska zupanija,Croatia,2004,16465.97
+HR033,Zadarska zupanija,Croatia,2005,17338.31
+HR033,Zadarska zupanija,Croatia,2006,17280.22
+HR033,Zadarska zupanija,Croatia,2007,18934.64
+HR033,Zadarska zupanija,Croatia,2008,19641.55
+HR033,Zadarska zupanija,Croatia,2009,17660.19
+HR033,Zadarska zupanija,Croatia,2010,16399.71
+HR033,Zadarska zupanija,Croatia,2011,16013.09
+HR033,Zadarska zupanija,Croatia,2012,15657.67
+HR033,Zadarska zupanija,Croatia,2013,16007.52
+HR033,Zadarska zupanija,Croatia,2014,16272.59
+HR033,Zadarska zupanija,Croatia,2015,16971.47
+HR033,Zadarska zupanija,Croatia,2016,17872.96
+HR033,Zadarska zupanija,Croatia,2017,19281.12
+HR033,Zadarska zupanija,Croatia,2018,20564.59
+HR033,Zadarska zupanija,Croatia,2019,21194.87
+HR033,Zadarska zupanija,Croatia,2020,19693.94
+HR033,Zadarska zupanija,Croatia,2021,22470.83
+HR033,Zadarska zupanija,Croatia,2022,23991.45
+HR034,Sibensko-kninska zupanija,Croatia,2000,11514.8
+HR034,Sibensko-kninska zupanija,Croatia,2001,11633.49
+HR034,Sibensko-kninska zupanija,Croatia,2002,12480.45
+HR034,Sibensko-kninska zupanija,Croatia,2003,13766.6
+HR034,Sibensko-kninska zupanija,Croatia,2004,14796.66
+HR034,Sibensko-kninska zupanija,Croatia,2005,16029.77
+HR034,Sibensko-kninska zupanija,Croatia,2006,15883.57
+HR034,Sibensko-kninska zupanija,Croatia,2007,17800.63
+HR034,Sibensko-kninska zupanija,Croatia,2008,17020.17
+HR034,Sibensko-kninska zupanija,Croatia,2009,14569.06
+HR034,Sibensko-kninska zupanija,Croatia,2010,15542.85
+HR034,Sibensko-kninska zupanija,Croatia,2011,15598.05
+HR034,Sibensko-kninska zupanija,Croatia,2012,15298.24
+HR034,Sibensko-kninska zupanija,Croatia,2013,15815.03
+HR034,Sibensko-kninska zupanija,Croatia,2014,16014.71
+HR034,Sibensko-kninska zupanija,Croatia,2015,16374.42
+HR034,Sibensko-kninska zupanija,Croatia,2016,17181.11
+HR034,Sibensko-kninska zupanija,Croatia,2017,18611.99
+HR034,Sibensko-kninska zupanija,Croatia,2018,19328.88
+HR034,Sibensko-kninska zupanija,Croatia,2019,20250.14
+HR034,Sibensko-kninska zupanija,Croatia,2020,18664.0
+HR034,Sibensko-kninska zupanija,Croatia,2021,21426.76
+HR034,Sibensko-kninska zupanija,Croatia,2022,23261.61
+HR035,Splitsko-dalmatinska zupanija,Croatia,2000,13282.52
+HR035,Splitsko-dalmatinska zupanija,Croatia,2001,13770.86
+HR035,Splitsko-dalmatinska zupanija,Croatia,2002,14200.92
+HR035,Splitsko-dalmatinska zupanija,Croatia,2003,14968.09
+HR035,Splitsko-dalmatinska zupanija,Croatia,2004,16279.86
+HR035,Splitsko-dalmatinska zupanija,Croatia,2005,16312.01
+HR035,Splitsko-dalmatinska zupanija,Croatia,2006,17309.95
+HR035,Splitsko-dalmatinska zupanija,Croatia,2007,18881.51
+HR035,Splitsko-dalmatinska zupanija,Croatia,2008,18443.38
+HR035,Splitsko-dalmatinska zupanija,Croatia,2009,16845.9
+HR035,Splitsko-dalmatinska zupanija,Croatia,2010,16387.65
+HR035,Splitsko-dalmatinska zupanija,Croatia,2011,15924.27
+HR035,Splitsko-dalmatinska zupanija,Croatia,2012,15413.89
+HR035,Splitsko-dalmatinska zupanija,Croatia,2013,15564.39
+HR035,Splitsko-dalmatinska zupanija,Croatia,2014,15723.24
+HR035,Splitsko-dalmatinska zupanija,Croatia,2015,16371.0
+HR035,Splitsko-dalmatinska zupanija,Croatia,2016,17202.63
+HR035,Splitsko-dalmatinska zupanija,Croatia,2017,17894.78
+HR035,Splitsko-dalmatinska zupanija,Croatia,2018,18410.34
+HR035,Splitsko-dalmatinska zupanija,Croatia,2019,19820.69
+HR035,Splitsko-dalmatinska zupanija,Croatia,2020,17379.4
+HR035,Splitsko-dalmatinska zupanija,Croatia,2021,20427.91
+HR035,Splitsko-dalmatinska zupanija,Croatia,2022,21981.32
+HR036,Istarska zupanija,Croatia,2000,21492.5
+HR036,Istarska zupanija,Croatia,2001,23052.28
+HR036,Istarska zupanija,Croatia,2002,24450.82
+HR036,Istarska zupanija,Croatia,2003,25771.09
+HR036,Istarska zupanija,Croatia,2004,26772.22
+HR036,Istarska zupanija,Croatia,2005,26727.81
+HR036,Istarska zupanija,Croatia,2006,27468.34
+HR036,Istarska zupanija,Croatia,2007,28677.08
+HR036,Istarska zupanija,Croatia,2008,27726.59
+HR036,Istarska zupanija,Croatia,2009,26580.55
+HR036,Istarska zupanija,Croatia,2010,26002.33
+HR036,Istarska zupanija,Croatia,2011,25841.74
+HR036,Istarska zupanija,Croatia,2012,24670.8
+HR036,Istarska zupanija,Croatia,2013,24885.95
+HR036,Istarska zupanija,Croatia,2014,25492.01
+HR036,Istarska zupanija,Croatia,2015,26398.44
+HR036,Istarska zupanija,Croatia,2016,28251.69
+HR036,Istarska zupanija,Croatia,2017,29196.02
+HR036,Istarska zupanija,Croatia,2018,29426.17
+HR036,Istarska zupanija,Croatia,2019,30029.49
+HR036,Istarska zupanija,Croatia,2020,24287.89
+HR036,Istarska zupanija,Croatia,2021,29693.15
+HR036,Istarska zupanija,Croatia,2022,32970.39
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2000,14696.39
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2001,15274.46
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2002,15588.03
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2003,16893.05
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2004,18689.31
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2005,19600.33
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2006,20613.15
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2007,23260.14
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2008,22584.5
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2009,20875.96
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2010,20101.29
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2011,19488.5
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2012,19280.25
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2013,20034.6
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2014,20592.0
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2015,21563.78
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2016,22918.39
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2017,24699.28
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2018,25156.66
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2019,27025.75
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2020,20176.13
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2021,25421.38
+HR037,Dubrovacko-neretvanska zupanija,Croatia,2022,28424.23
+HR050,Grad Zagreb,Croatia,2000,25555.66
+HR050,Grad Zagreb,Croatia,2001,27307.12
+HR050,Grad Zagreb,Croatia,2002,28819.34
+HR050,Grad Zagreb,Croatia,2003,31005.1
+HR050,Grad Zagreb,Croatia,2004,32505.89
+HR050,Grad Zagreb,Croatia,2005,34524.33
+HR050,Grad Zagreb,Croatia,2006,36091.6
+HR050,Grad Zagreb,Croatia,2007,37872.8
+HR050,Grad Zagreb,Croatia,2008,38482.11
+HR050,Grad Zagreb,Croatia,2009,35785.95
+HR050,Grad Zagreb,Croatia,2010,37632.9
+HR050,Grad Zagreb,Croatia,2011,37636.36
+HR050,Grad Zagreb,Croatia,2012,37125.25
+HR050,Grad Zagreb,Croatia,2013,36652.17
+HR050,Grad Zagreb,Croatia,2014,36859.93
+HR050,Grad Zagreb,Croatia,2015,38018.69
+HR050,Grad Zagreb,Croatia,2016,39437.63
+HR050,Grad Zagreb,Croatia,2017,41128.8
+HR050,Grad Zagreb,Croatia,2018,42873.52
+HR050,Grad Zagreb,Croatia,2019,44716.97
+HR050,Grad Zagreb,Croatia,2020,41637.48
+HR050,Grad Zagreb,Croatia,2021,46631.2
+HR050,Grad Zagreb,Croatia,2022,49208.93
+HR061,Međimurska županija,Croatia,2000,12385.74
+HR061,Međimurska županija,Croatia,2001,13019.73
+HR061,Međimurska županija,Croatia,2002,14190.85
+HR061,Međimurska županija,Croatia,2003,14248.64
+HR061,Međimurska županija,Croatia,2004,14466.18
+HR061,Međimurska županija,Croatia,2005,14984.72
+HR061,Međimurska županija,Croatia,2006,16354.53
+HR061,Međimurska županija,Croatia,2007,16839.87
+HR061,Međimurska županija,Croatia,2008,18244.65
+HR061,Međimurska županija,Croatia,2009,17043.96
+HR061,Međimurska županija,Croatia,2010,16107.63
+HR061,Međimurska županija,Croatia,2011,16324.58
+HR061,Međimurska županija,Croatia,2012,15915.36
+HR061,Međimurska županija,Croatia,2013,18585.58
+HR061,Međimurska županija,Croatia,2014,16679.51
+HR061,Međimurska županija,Croatia,2015,17129.82
+HR061,Međimurska županija,Croatia,2016,18161.59
+HR061,Međimurska županija,Croatia,2017,19156.17
+HR061,Međimurska županija,Croatia,2018,19974.26
+HR061,Međimurska županija,Croatia,2019,21262.39
+HR061,Međimurska županija,Croatia,2020,20645.46
+HR061,Međimurska županija,Croatia,2021,23581.99
+HR061,Međimurska županija,Croatia,2022,24873.27
+HR062,Varaždinska županija,Croatia,2000,13679.23
+HR062,Varaždinska županija,Croatia,2001,14584.41
+HR062,Varaždinska županija,Croatia,2002,15964.77
+HR062,Varaždinska županija,Croatia,2003,16310.99
+HR062,Varaždinska županija,Croatia,2004,15677.97
+HR062,Varaždinska županija,Croatia,2005,16136.98
+HR062,Varaždinska županija,Croatia,2006,16926.06
+HR062,Varaždinska županija,Croatia,2007,17619.91
+HR062,Varaždinska županija,Croatia,2008,18667.04
+HR062,Varaždinska županija,Croatia,2009,17531.17
+HR062,Varaždinska županija,Croatia,2010,16450.71
+HR062,Varaždinska županija,Croatia,2011,16499.36
+HR062,Varaždinska županija,Croatia,2012,16061.21
+HR062,Varaždinska županija,Croatia,2013,16490.97
+HR062,Varaždinska županija,Croatia,2014,16694.55
+HR062,Varaždinska županija,Croatia,2015,17300.11
+HR062,Varaždinska županija,Croatia,2016,18482.96
+HR062,Varaždinska županija,Croatia,2017,19763.87
+HR062,Varaždinska županija,Croatia,2018,21580.1
+HR062,Varaždinska županija,Croatia,2019,22450.96
+HR062,Varaždinska županija,Croatia,2020,21796.95
+HR062,Varaždinska županija,Croatia,2021,23828.77
+HR062,Varaždinska županija,Croatia,2022,25291.36
+HR063,Koprivničko-križevačka županija,Croatia,2000,16400.99
+HR063,Koprivničko-križevačka županija,Croatia,2001,16535.49
+HR063,Koprivničko-križevačka županija,Croatia,2002,17279.31
+HR063,Koprivničko-križevačka županija,Croatia,2003,17496.99
+HR063,Koprivničko-križevačka županija,Croatia,2004,17155.8
+HR063,Koprivničko-križevačka županija,Croatia,2005,16769.82
+HR063,Koprivničko-križevačka županija,Croatia,2006,18556.33
+HR063,Koprivničko-križevačka županija,Croatia,2007,19109.61
+HR063,Koprivničko-križevačka županija,Croatia,2008,18340.1
+HR063,Koprivničko-križevačka županija,Croatia,2009,16986.11
+HR063,Koprivničko-križevačka županija,Croatia,2010,15864.06
+HR063,Koprivničko-križevačka županija,Croatia,2011,15884.73
+HR063,Koprivničko-križevačka županija,Croatia,2012,15413.6
+HR063,Koprivničko-križevačka županija,Croatia,2013,15654.48
+HR063,Koprivničko-križevačka županija,Croatia,2014,15736.5
+HR063,Koprivničko-križevačka županija,Croatia,2015,16074.96
+HR063,Koprivničko-križevačka županija,Croatia,2016,16996.24
+HR063,Koprivničko-križevačka županija,Croatia,2017,17561.74
+HR063,Koprivničko-križevačka županija,Croatia,2018,17564.31
+HR063,Koprivničko-križevačka županija,Croatia,2019,18807.54
+HR063,Koprivničko-križevačka županija,Croatia,2020,18030.0
+HR063,Koprivničko-križevačka županija,Croatia,2021,20187.09
+HR063,Koprivničko-križevačka županija,Croatia,2022,21253.65
+HR064,Krapinsko-zagorska županija,Croatia,2000,11266.9
+HR064,Krapinsko-zagorska županija,Croatia,2001,12420.0
+HR064,Krapinsko-zagorska županija,Croatia,2002,12396.47
+HR064,Krapinsko-zagorska županija,Croatia,2003,12794.69
+HR064,Krapinsko-zagorska županija,Croatia,2004,12796.52
+HR064,Krapinsko-zagorska županija,Croatia,2005,13877.83
+HR064,Krapinsko-zagorska županija,Croatia,2006,14057.75
+HR064,Krapinsko-zagorska županija,Croatia,2007,15110.18
+HR064,Krapinsko-zagorska županija,Croatia,2008,14590.58
+HR064,Krapinsko-zagorska županija,Croatia,2009,12908.04
+HR064,Krapinsko-zagorska županija,Croatia,2010,11952.19
+HR064,Krapinsko-zagorska županija,Croatia,2011,12182.98
+HR064,Krapinsko-zagorska županija,Croatia,2012,11918.9
+HR064,Krapinsko-zagorska županija,Croatia,2013,12252.93
+HR064,Krapinsko-zagorska županija,Croatia,2014,12712.94
+HR064,Krapinsko-zagorska županija,Croatia,2015,13236.95
+HR064,Krapinsko-zagorska županija,Croatia,2016,14233.87
+HR064,Krapinsko-zagorska županija,Croatia,2017,15120.91
+HR064,Krapinsko-zagorska županija,Croatia,2018,15661.15
+HR064,Krapinsko-zagorska županija,Croatia,2019,16558.15
+HR064,Krapinsko-zagorska županija,Croatia,2020,15294.91
+HR064,Krapinsko-zagorska županija,Croatia,2021,17200.27
+HR064,Krapinsko-zagorska županija,Croatia,2022,18301.05
+HR065,Zagrebačka županija,Croatia,2000,12078.42
+HR065,Zagrebačka županija,Croatia,2001,11313.25
+HR065,Zagrebačka županija,Croatia,2002,13300.73
+HR065,Zagrebačka županija,Croatia,2003,13618.97
+HR065,Zagrebačka županija,Croatia,2004,14325.97
+HR065,Zagrebačka županija,Croatia,2005,15623.74
+HR065,Zagrebačka županija,Croatia,2006,15279.83
+HR065,Zagrebačka županija,Croatia,2007,16639.78
+HR065,Zagrebačka županija,Croatia,2008,17104.32
+HR065,Zagrebačka županija,Croatia,2009,16119.25
+HR065,Zagrebačka županija,Croatia,2010,14981.18
+HR065,Zagrebačka županija,Croatia,2011,15395.95
+HR065,Zagrebačka županija,Croatia,2012,15141.44
+HR065,Zagrebačka županija,Croatia,2013,15162.78
+HR065,Zagrebačka županija,Croatia,2014,15403.53
+HR065,Zagrebačka županija,Croatia,2015,16031.86
+HR065,Zagrebačka županija,Croatia,2016,16670.91
+HR065,Zagrebačka županija,Croatia,2017,17777.75
+HR065,Zagrebačka županija,Croatia,2018,18950.96
+HR065,Zagrebačka županija,Croatia,2019,19954.27
+HR065,Zagrebačka županija,Croatia,2020,19441.94
+HR065,Zagrebačka županija,Croatia,2021,22209.23
+HR065,Zagrebačka županija,Croatia,2022,23549.67
+ME00,Crna Gora,Montenegro,2000,10009.75
+ME00,Crna Gora,Montenegro,2001,10074.88
+ME00,Crna Gora,Montenegro,2002,10231.64
+ME00,Crna Gora,Montenegro,2003,10450.67
+ME00,Crna Gora,Montenegro,2004,10885.83
+ME00,Crna Gora,Montenegro,2005,11337.51
+ME00,Crna Gora,Montenegro,2006,12301.38
+ME00,Crna Gora,Montenegro,2007,13113.11
+ME00,Crna Gora,Montenegro,2008,14031.53
+ME00,Crna Gora,Montenegro,2009,13176.84
+ME00,Crna Gora,Montenegro,2010,13512.26
+ME00,Crna Gora,Montenegro,2011,13933.79
+ME00,Crna Gora,Montenegro,2012,13542.91
+ME00,Crna Gora,Montenegro,2013,14009.7
+ME00,Crna Gora,Montenegro,2014,14246.05
+ME00,Crna Gora,Montenegro,2015,14720.61
+ME00,Crna Gora,Montenegro,2016,15151.43
+ME00,Crna Gora,Montenegro,2017,15864.07
+ME00,Crna Gora,Montenegro,2018,16673.57
+ME00,Crna Gora,Montenegro,2019,17356.58
+ME00,Crna Gora,Montenegro,2020,14716.95
+ME00,Crna Gora,Montenegro,2021,16692.96
+ME00,Crna Gora,Montenegro,2022,17819.81
+MK001,Vardarski,North Macedonia,2000,6793.95
+MK001,Vardarski,North Macedonia,2001,7399.78
+MK001,Vardarski,North Macedonia,2002,7515.11
+MK001,Vardarski,North Macedonia,2003,8573.45
+MK001,Vardarski,North Macedonia,2004,8383.22
+MK001,Vardarski,North Macedonia,2005,9920.26
+MK001,Vardarski,North Macedonia,2006,9955.03
+MK001,Vardarski,North Macedonia,2007,9312.26
+MK001,Vardarski,North Macedonia,2008,9763.74
+MK001,Vardarski,North Macedonia,2009,9924.49
+MK001,Vardarski,North Macedonia,2010,10666.93
+MK001,Vardarski,North Macedonia,2011,11169.06
+MK001,Vardarski,North Macedonia,2012,11831.63
+MK001,Vardarski,North Macedonia,2013,12898.6
+MK001,Vardarski,North Macedonia,2014,12979.56
+MK001,Vardarski,North Macedonia,2015,13517.57
+MK001,Vardarski,North Macedonia,2016,13546.65
+MK001,Vardarski,North Macedonia,2017,13447.01
+MK001,Vardarski,North Macedonia,2018,13966.96
+MK001,Vardarski,North Macedonia,2019,15037.22
+MK001,Vardarski,North Macedonia,2020,14285.18
+MK001,Vardarski,North Macedonia,2021,15493.32
+MK001,Vardarski,North Macedonia,2022,16649.91
+MK002,Istocen,North Macedonia,2000,6496.82
+MK002,Istocen,North Macedonia,2001,5642.94
+MK002,Istocen,North Macedonia,2002,5981.29
+MK002,Istocen,North Macedonia,2003,6191.89
+MK002,Istocen,North Macedonia,2004,6754.1
+MK002,Istocen,North Macedonia,2005,6586.38
+MK002,Istocen,North Macedonia,2006,7802.07
+MK002,Istocen,North Macedonia,2007,8208.47
+MK002,Istocen,North Macedonia,2008,9283.66
+MK002,Istocen,North Macedonia,2009,9501.69
+MK002,Istocen,North Macedonia,2010,11056.99
+MK002,Istocen,North Macedonia,2011,11365.66
+MK002,Istocen,North Macedonia,2012,10809.31
+MK002,Istocen,North Macedonia,2013,10887.47
+MK002,Istocen,North Macedonia,2014,11552.72
+MK002,Istocen,North Macedonia,2015,11761.35
+MK002,Istocen,North Macedonia,2016,11922.47
+MK002,Istocen,North Macedonia,2017,12658.57
+MK002,Istocen,North Macedonia,2018,13044.35
+MK002,Istocen,North Macedonia,2019,13341.53
+MK002,Istocen,North Macedonia,2020,12923.39
+MK002,Istocen,North Macedonia,2021,14766.08
+MK002,Istocen,North Macedonia,2022,16372.29
+MK003,Jugozapaden,North Macedonia,2000,7314.54
+MK003,Jugozapaden,North Macedonia,2001,6531.24
+MK003,Jugozapaden,North Macedonia,2002,6716.59
+MK003,Jugozapaden,North Macedonia,2003,6111.56
+MK003,Jugozapaden,North Macedonia,2004,6920.45
+MK003,Jugozapaden,North Macedonia,2005,6377.52
+MK003,Jugozapaden,North Macedonia,2006,7441.78
+MK003,Jugozapaden,North Macedonia,2007,7440.78
+MK003,Jugozapaden,North Macedonia,2008,8621.33
+MK003,Jugozapaden,North Macedonia,2009,7605.75
+MK003,Jugozapaden,North Macedonia,2010,8481.86
+MK003,Jugozapaden,North Macedonia,2011,8836.61
+MK003,Jugozapaden,North Macedonia,2012,8546.82
+MK003,Jugozapaden,North Macedonia,2013,8575.99
+MK003,Jugozapaden,North Macedonia,2014,8944.71
+MK003,Jugozapaden,North Macedonia,2015,9872.98
+MK003,Jugozapaden,North Macedonia,2016,9955.6
+MK003,Jugozapaden,North Macedonia,2017,10414.45
+MK003,Jugozapaden,North Macedonia,2018,10524.87
+MK003,Jugozapaden,North Macedonia,2019,10609.34
+MK003,Jugozapaden,North Macedonia,2020,10052.99
+MK003,Jugozapaden,North Macedonia,2021,12580.7
+MK003,Jugozapaden,North Macedonia,2022,14441.3
+MK004,Jugoistocen,North Macedonia,2000,7269.31
+MK004,Jugoistocen,North Macedonia,2001,7020.6
+MK004,Jugoistocen,North Macedonia,2002,7190.3
+MK004,Jugoistocen,North Macedonia,2003,7744.88
+MK004,Jugoistocen,North Macedonia,2004,8210.84
+MK004,Jugoistocen,North Macedonia,2005,9591.76
+MK004,Jugoistocen,North Macedonia,2006,9023.39
+MK004,Jugoistocen,North Macedonia,2007,10017.93
+MK004,Jugoistocen,North Macedonia,2008,9574.88
+MK004,Jugoistocen,North Macedonia,2009,10490.87
+MK004,Jugoistocen,North Macedonia,2010,11897.42
+MK004,Jugoistocen,North Macedonia,2011,12732.5
+MK004,Jugoistocen,North Macedonia,2012,12646.86
+MK004,Jugoistocen,North Macedonia,2013,12788.9
+MK004,Jugoistocen,North Macedonia,2014,14386.99
+MK004,Jugoistocen,North Macedonia,2015,14641.98
+MK004,Jugoistocen,North Macedonia,2016,15324.4
+MK004,Jugoistocen,North Macedonia,2017,15254.76
+MK004,Jugoistocen,North Macedonia,2018,14979.05
+MK004,Jugoistocen,North Macedonia,2019,15324.32
+MK004,Jugoistocen,North Macedonia,2020,14268.01
+MK004,Jugoistocen,North Macedonia,2021,15274.53
+MK004,Jugoistocen,North Macedonia,2022,16997.92
+MK005,Pelagoniski,North Macedonia,2000,10062.76
+MK005,Pelagoniski,North Macedonia,2001,10025.19
+MK005,Pelagoniski,North Macedonia,2002,10458.1
+MK005,Pelagoniski,North Macedonia,2003,11202.71
+MK005,Pelagoniski,North Macedonia,2004,10604.11
+MK005,Pelagoniski,North Macedonia,2005,12301.42
+MK005,Pelagoniski,North Macedonia,2006,9839.96
+MK005,Pelagoniski,North Macedonia,2007,10580.23
+MK005,Pelagoniski,North Macedonia,2008,11543.75
+MK005,Pelagoniski,North Macedonia,2009,11607.8
+MK005,Pelagoniski,North Macedonia,2010,11871.79
+MK005,Pelagoniski,North Macedonia,2011,11366.89
+MK005,Pelagoniski,North Macedonia,2012,10951.83
+MK005,Pelagoniski,North Macedonia,2013,11672.71
+MK005,Pelagoniski,North Macedonia,2014,11919.44
+MK005,Pelagoniski,North Macedonia,2015,12095.93
+MK005,Pelagoniski,North Macedonia,2016,12655.89
+MK005,Pelagoniski,North Macedonia,2017,12603.04
+MK005,Pelagoniski,North Macedonia,2018,13579.62
+MK005,Pelagoniski,North Macedonia,2019,14231.47
+MK005,Pelagoniski,North Macedonia,2020,13550.42
+MK005,Pelagoniski,North Macedonia,2021,13846.21
+MK005,Pelagoniski,North Macedonia,2022,14775.48
+MK006,Poloski,North Macedonia,2000,4484.01
+MK006,Poloski,North Macedonia,2001,3897.61
+MK006,Poloski,North Macedonia,2002,4198.65
+MK006,Poloski,North Macedonia,2003,4779.77
+MK006,Poloski,North Macedonia,2004,4517.78
+MK006,Poloski,North Macedonia,2005,4244.79
+MK006,Poloski,North Macedonia,2006,5174.17
+MK006,Poloski,North Macedonia,2007,5151.66
+MK006,Poloski,North Macedonia,2008,5571.72
+MK006,Poloski,North Macedonia,2009,5478.47
+MK006,Poloski,North Macedonia,2010,5623.6
+MK006,Poloski,North Macedonia,2011,5778.32
+MK006,Poloski,North Macedonia,2012,5383.6
+MK006,Poloski,North Macedonia,2013,5695.24
+MK006,Poloski,North Macedonia,2014,5548.86
+MK006,Poloski,North Macedonia,2015,5650.51
+MK006,Poloski,North Macedonia,2016,5940.98
+MK006,Poloski,North Macedonia,2017,6133.47
+MK006,Poloski,North Macedonia,2018,6241.31
+MK006,Poloski,North Macedonia,2019,6560.7
+MK006,Poloski,North Macedonia,2020,6308.93
+MK006,Poloski,North Macedonia,2021,7279.94
+MK006,Poloski,North Macedonia,2022,8523.17
+MK007,Severoistocen,North Macedonia,2000,5652.62
+MK007,Severoistocen,North Macedonia,2001,4883.64
+MK007,Severoistocen,North Macedonia,2002,4880.33
+MK007,Severoistocen,North Macedonia,2003,5151.35
+MK007,Severoistocen,North Macedonia,2004,5110.64
+MK007,Severoistocen,North Macedonia,2005,5900.99
+MK007,Severoistocen,North Macedonia,2006,5431.65
+MK007,Severoistocen,North Macedonia,2007,5289.9
+MK007,Severoistocen,North Macedonia,2008,7037.09
+MK007,Severoistocen,North Macedonia,2009,6065.31
+MK007,Severoistocen,North Macedonia,2010,6201.66
+MK007,Severoistocen,North Macedonia,2011,7395.04
+MK007,Severoistocen,North Macedonia,2012,7374.64
+MK007,Severoistocen,North Macedonia,2013,7268.71
+MK007,Severoistocen,North Macedonia,2014,7038.09
+MK007,Severoistocen,North Macedonia,2015,7614.47
+MK007,Severoistocen,North Macedonia,2016,7544.48
+MK007,Severoistocen,North Macedonia,2017,7600.24
+MK007,Severoistocen,North Macedonia,2018,7726.11
+MK007,Severoistocen,North Macedonia,2019,7802.18
+MK007,Severoistocen,North Macedonia,2020,7413.21
+MK007,Severoistocen,North Macedonia,2021,8400.1
+MK007,Severoistocen,North Macedonia,2022,9275.47
+MK008,Skopski,North Macedonia,2000,12595.15
+MK008,Skopski,North Macedonia,2001,12754.53
+MK008,Skopski,North Macedonia,2002,12627.23
+MK008,Skopski,North Macedonia,2003,12221.66
+MK008,Skopski,North Macedonia,2004,13313.65
+MK008,Skopski,North Macedonia,2005,13364.27
+MK008,Skopski,North Macedonia,2006,14960.11
+MK008,Skopski,North Macedonia,2007,16565.69
+MK008,Skopski,North Macedonia,2008,16562.46
+MK008,Skopski,North Macedonia,2009,16655.31
+MK008,Skopski,North Macedonia,2010,16200.68
+MK008,Skopski,North Macedonia,2011,16188.57
+MK008,Skopski,North Macedonia,2012,16443.42
+MK008,Skopski,North Macedonia,2013,16742.01
+MK008,Skopski,North Macedonia,2014,17335.76
+MK008,Skopski,North Macedonia,2015,17940.39
+MK008,Skopski,North Macedonia,2016,18446.26
+MK008,Skopski,North Macedonia,2017,18422.09
+MK008,Skopski,North Macedonia,2018,18959.7
+MK008,Skopski,North Macedonia,2019,19763.94
+MK008,Skopski,North Macedonia,2020,18952.05
+MK008,Skopski,North Macedonia,2021,20402.42
+MK008,Skopski,North Macedonia,2022,21437.48
+RS110,Београдска област,Serbia,2000,10523.01
+RS110,Београдска област,Serbia,2001,11725.68
+RS110,Београдска област,Serbia,2002,13732.29
+RS110,Београдска област,Serbia,2003,14892.38
+RS110,Београдска област,Serbia,2004,17510.35
+RS110,Београдска област,Serbia,2005,18413.66
+RS110,Београдска област,Serbia,2006,19909.47
+RS110,Београдска област,Serbia,2007,21952.47
+RS110,Београдска област,Serbia,2008,23796.13
+RS110,Београдска област,Serbia,2009,22666.49
+RS110,Београдска област,Serbia,2010,22731.21
+RS110,Београдска област,Serbia,2011,22587.16
+RS110,Београдска област,Serbia,2012,22720.5
+RS110,Београдска област,Serbia,2013,23283.45
+RS110,Београдска област,Serbia,2014,21887.46
+RS110,Београдска област,Serbia,2015,22634.76
+RS110,Београдска област,Serbia,2016,23520.93
+RS110,Београдска област,Serbia,2017,24099.88
+RS110,Београдска област,Serbia,2018,25652.53
+RS110,Београдска област,Serbia,2019,27164.02
+RS110,Београдска област,Serbia,2020,26843.44
+RS110,Београдска област,Serbia,2021,28038.43
+RS110,Београдска област,Serbia,2022,29945.9
+RS121,Западнобачка област,Serbia,2000,7045.03
+RS121,Западнобачка област,Serbia,2001,7645.08
+RS121,Западнобачка област,Serbia,2002,7391.81
+RS121,Западнобачка област,Serbia,2003,7272.87
+RS121,Западнобачка област,Serbia,2004,8027.44
+RS121,Западнобачка област,Serbia,2005,8504.0
+RS121,Западнобачка област,Serbia,2006,8705.37
+RS121,Западнобачка област,Serbia,2007,9369.69
+RS121,Западнобачка област,Serbia,2008,10040.3
+RS121,Западнобачка област,Serbia,2009,9192.22
+RS121,Западнобачка област,Serbia,2010,9388.89
+RS121,Западнобачка област,Serbia,2011,10335.05
+RS121,Западнобачка област,Serbia,2012,10336.28
+RS121,Западнобачка област,Serbia,2013,9851.57
+RS121,Западнобачка област,Serbia,2014,9787.38
+RS121,Западнобачка област,Serbia,2015,10644.92
+RS121,Западнобачка област,Serbia,2016,10878.56
+RS121,Западнобачка област,Serbia,2017,11375.85
+RS121,Западнобачка област,Serbia,2018,10940.87
+RS121,Западнобачка област,Serbia,2019,11427.19
+RS121,Западнобачка област,Serbia,2020,11515.28
+RS121,Западнобачка област,Serbia,2021,12527.23
+RS121,Западнобачка област,Serbia,2022,14397.17
+RS122,Јужнобанатска област,Serbia,2000,7492.48
+RS122,Јужнобанатска област,Serbia,2001,8213.37
+RS122,Јужнобанатска област,Serbia,2002,8169.59
+RS122,Јужнобанатска област,Serbia,2003,8095.63
+RS122,Јужнобанатска област,Serbia,2004,8802.44
+RS122,Јужнобанатска област,Serbia,2005,9367.98
+RS122,Јужнобанатска област,Serbia,2006,9570.68
+RS122,Јужнобанатска област,Serbia,2007,10307.86
+RS122,Јужнобанатска област,Serbia,2008,10803.37
+RS122,Јужнобанатска област,Serbia,2009,10019.84
+RS122,Јужнобанатска област,Serbia,2010,10219.16
+RS122,Јужнобанатска област,Serbia,2011,10980.3
+RS122,Јужнобанатска област,Serbia,2012,11072.29
+RS122,Јужнобанатска област,Serbia,2013,11106.21
+RS122,Јужнобанатска област,Serbia,2014,11415.78
+RS122,Јужнобанатска област,Serbia,2015,11366.63
+RS122,Јужнобанатска област,Serbia,2016,12469.67
+RS122,Јужнобанатска област,Serbia,2017,12723.39
+RS122,Јужнобанатска област,Serbia,2018,13667.9
+RS122,Јужнобанатска област,Serbia,2019,14193.1
+RS122,Јужнобанатска област,Serbia,2020,14225.05
+RS122,Јужнобанатска област,Serbia,2021,15404.34
+RS122,Јужнобанатска област,Serbia,2022,17439.08
+RS123,Јужнобачка област,Serbia,2000,11325.63
+RS123,Јужнобачка област,Serbia,2001,12439.64
+RS123,Јужнобачка област,Serbia,2002,12961.41
+RS123,Јужнобачка област,Serbia,2003,12833.46
+RS123,Јужнобачка област,Serbia,2004,13608.84
+RS123,Јужнобачка област,Serbia,2005,14525.49
+RS123,Јужнобачка област,Serbia,2006,14748.2
+RS123,Јужнобачка област,Serbia,2007,16038.84
+RS123,Јужнобачка област,Serbia,2008,16115.74
+RS123,Јужнобачка област,Serbia,2009,15370.1
+RS123,Јужнобачка област,Serbia,2010,15750.21
+RS123,Јужнобачка област,Serbia,2011,16440.17
+RS123,Јужнобачка област,Serbia,2012,16759.09
+RS123,Јужнобачка област,Serbia,2013,18365.77
+RS123,Јужнобачка област,Serbia,2014,17991.99
+RS123,Јужнобачка област,Serbia,2015,17122.48
+RS123,Јужнобачка област,Serbia,2016,17715.7
+RS123,Јужнобачка област,Serbia,2017,17762.52
+RS123,Јужнобачка област,Serbia,2018,17923.58
+RS123,Јужнобачка област,Serbia,2019,18475.53
+RS123,Јужнобачка област,Serbia,2020,18381.29
+RS123,Јужнобачка област,Serbia,2021,19755.62
+RS123,Јужнобачка област,Serbia,2022,21961.69
+RS124,Севернобанатска област,Serbia,2000,7289.24
+RS124,Севернобанатска област,Serbia,2001,8002.73
+RS124,Севернобанатска област,Serbia,2002,7913.09
+RS124,Севернобанатска област,Serbia,2003,7847.73
+RS124,Севернобанатска област,Serbia,2004,8578.87
+RS124,Севернобанатска област,Serbia,2005,9124.43
+RS124,Севернобанатска област,Serbia,2006,9317.31
+RS124,Севернобанатска област,Serbia,2007,10059.86
+RS124,Севернобанатска област,Serbia,2008,10649.27
+RS124,Севернобанатска област,Serbia,2009,9862.63
+RS124,Севернобанатска област,Serbia,2010,10094.98
+RS124,Севернобанатска област,Serbia,2011,11004.71
+RS124,Севернобанатска област,Serbia,2012,11078.43
+RS124,Севернобанатска област,Serbia,2013,10388.5
+RS124,Севернобанатска област,Serbia,2014,10406.85
+RS124,Севернобанатска област,Serbia,2015,11103.14
+RS124,Севернобанатска област,Serbia,2016,11235.22
+RS124,Севернобанатска област,Serbia,2017,11416.08
+RS124,Севернобанатска област,Serbia,2018,11796.67
+RS124,Севернобанатска област,Serbia,2019,12298.93
+RS124,Севернобанатска област,Serbia,2020,12372.6
+RS124,Севернобанатска област,Serbia,2021,13446.39
+RS124,Севернобанатска област,Serbia,2022,15747.62
+RS125,Севернобачка област,Serbia,2000,7263.92
+RS125,Севернобачка област,Serbia,2001,8025.89
+RS125,Севернобачка област,Serbia,2002,8119.99
+RS125,Севернобачка област,Serbia,2003,8133.5
+RS125,Севернобачка област,Serbia,2004,8798.78
+RS125,Севернобачка област,Serbia,2005,9462.96
+RS125,Севернобачка област,Serbia,2006,9771.92
+RS125,Севернобачка област,Serbia,2007,10605.79
+RS125,Севернобачка област,Serbia,2008,11044.85
+RS125,Севернобачка област,Serbia,2009,10481.45
+RS125,Севернобачка област,Serbia,2010,10728.39
+RS125,Севернобачка област,Serbia,2011,11317.75
+RS125,Севернобачка област,Serbia,2012,11496.39
+RS125,Севернобачка област,Serbia,2013,11193.66
+RS125,Севернобачка област,Serbia,2014,11687.69
+RS125,Севернобачка област,Serbia,2015,12343.94
+RS125,Севернобачка област,Serbia,2016,13007.19
+RS125,Севернобачка област,Serbia,2017,13154.6
+RS125,Севернобачка област,Serbia,2018,13450.5
+RS125,Севернобачка област,Serbia,2019,13957.81
+RS125,Севернобачка област,Serbia,2020,13980.91
+RS125,Севернобачка област,Serbia,2021,15131.06
+RS125,Севернобачка област,Serbia,2022,17497.31
+RS126,Средњобанатска област,Serbia,2000,8373.71
+RS126,Средњобанатска област,Serbia,2001,9150.07
+RS126,Средњобанатска област,Serbia,2002,9038.88
+RS126,Средњобанатска област,Serbia,2003,8908.66
+RS126,Средњобанатска област,Serbia,2004,9752.47
+RS126,Средњобанатска област,Serbia,2005,10355.67
+RS126,Средњобанатска област,Serbia,2006,10513.8
+RS126,Средњобанатска област,Serbia,2007,11335.44
+RS126,Средњобанатска област,Serbia,2008,11946.12
+RS126,Средњобанатска област,Serbia,2009,11019.29
+RS126,Средњобанатска област,Serbia,2010,11291.37
+RS126,Средњобанатска област,Serbia,2011,12332.56
+RS126,Средњобанатска област,Serbia,2012,12400.54
+RS126,Средњобанатска област,Serbia,2013,12356.82
+RS126,Средњобанатска област,Serbia,2014,12477.57
+RS126,Средњобанатска област,Serbia,2015,12335.55
+RS126,Средњобанатска област,Serbia,2016,12387.37
+RS126,Средњобанатска област,Serbia,2017,12392.05
+RS126,Средњобанатска област,Serbia,2018,13380.76
+RS126,Средњобанатска област,Serbia,2019,13940.88
+RS126,Средњобанатска област,Serbia,2020,14017.8
+RS126,Средњобанатска област,Serbia,2021,15227.84
+RS126,Средњобанатска област,Serbia,2022,17483.18
+RS127,Сремска област,Serbia,2000,6873.12
+RS127,Сремска област,Serbia,2001,7470.1
+RS127,Сремска област,Serbia,2002,7397.07
+RS127,Сремска област,Serbia,2003,7299.2
+RS127,Сремска област,Serbia,2004,7984.46
+RS127,Сремска област,Serbia,2005,8569.34
+RS127,Сремска област,Serbia,2006,8823.48
+RS127,Сремска област,Serbia,2007,9551.9
+RS127,Сремска област,Serbia,2008,9992.49
+RS127,Сремска област,Serbia,2009,9424.98
+RS127,Сремска област,Serbia,2010,9657.33
+RS127,Сремска област,Serbia,2011,10277.41
+RS127,Сремска област,Serbia,2012,10398.33
+RS127,Сремска област,Serbia,2013,11051.64
+RS127,Сремска област,Serbia,2014,11348.71
+RS127,Сремска област,Serbia,2015,11803.48
+RS127,Сремска област,Serbia,2016,12528.96
+RS127,Сремска област,Serbia,2017,13471.97
+RS127,Сремска област,Serbia,2018,14175.15
+RS127,Сремска област,Serbia,2019,14713.34
+RS127,Сремска област,Serbia,2020,14736.74
+RS127,Сремска област,Serbia,2021,15938.04
+RS127,Сремска област,Serbia,2022,17925.99
+RS211,Златиборска област,Serbia,2000,5403.51
+RS211,Златиборска област,Serbia,2001,5637.79
+RS211,Златиборска област,Serbia,2002,5998.11
+RS211,Златиборска област,Serbia,2003,6808.35
+RS211,Златиборска област,Serbia,2004,6706.93
+RS211,Златиборска област,Serbia,2005,6855.89
+RS211,Златиборска област,Serbia,2006,7439.81
+RS211,Златиборска област,Serbia,2007,7672.19
+RS211,Златиборска област,Serbia,2008,7914.77
+RS211,Златиборска област,Serbia,2009,8621.29
+RS211,Златиборска област,Serbia,2010,8670.38
+RS211,Златиборска област,Serbia,2011,9557.19
+RS211,Златиборска област,Serbia,2012,9062.28
+RS211,Златиборска област,Serbia,2013,9380.13
+RS211,Златиборска област,Serbia,2014,9959.99
+RS211,Златиборска област,Serbia,2015,10368.52
+RS211,Златиборска област,Serbia,2016,11150.57
+RS211,Златиборска област,Serbia,2017,11251.51
+RS211,Златиборска област,Serbia,2018,11263.77
+RS211,Златиборска област,Serbia,2019,11855.97
+RS211,Златиборска област,Serbia,2020,11789.14
+RS211,Златиборска област,Serbia,2021,12859.48
+RS211,Златиборска област,Serbia,2022,13878.05
+RS212,Колубарска област,Serbia,2000,5783.52
+RS212,Колубарска област,Serbia,2001,5909.03
+RS212,Колубарска област,Serbia,2002,6030.7
+RS212,Колубарска област,Serbia,2003,6245.21
+RS212,Колубарска област,Serbia,2004,6544.39
+RS212,Колубарска област,Serbia,2005,6712.88
+RS212,Колубарска област,Serbia,2006,7382.25
+RS212,Колубарска област,Serbia,2007,7729.93
+RS212,Колубарска област,Serbia,2008,8130.35
+RS212,Колубарска област,Serbia,2009,9163.53
+RS212,Колубарска област,Serbia,2010,9062.97
+RS212,Колубарска област,Serbia,2011,9575.46
+RS212,Колубарска област,Serbia,2012,9112.79
+RS212,Колубарска област,Serbia,2013,9346.37
+RS212,Колубарска област,Serbia,2014,10012.07
+RS212,Колубарска област,Serbia,2015,10611.77
+RS212,Колубарска област,Serbia,2016,10696.98
+RS212,Колубарска област,Serbia,2017,11020.66
+RS212,Колубарска област,Serbia,2018,11039.3
+RS212,Колубарска област,Serbia,2019,11875.31
+RS212,Колубарска област,Serbia,2020,11999.38
+RS212,Колубарска област,Serbia,2021,12459.12
+RS212,Колубарска област,Serbia,2022,13504.53
+RS213,Мачванска област,Serbia,2000,5219.45
+RS213,Мачванска област,Serbia,2001,5588.64
+RS213,Мачванска област,Serbia,2002,5317.91
+RS213,Мачванска област,Serbia,2003,5333.61
+RS213,Мачванска област,Serbia,2004,5895.44
+RS213,Мачванска област,Serbia,2005,6325.96
+RS213,Мачванска област,Serbia,2006,5819.9
+RS213,Мачванска област,Serbia,2007,6787.7
+RS213,Мачванска област,Serbia,2008,7599.72
+RS213,Мачванска област,Serbia,2009,7809.32
+RS213,Мачванска област,Serbia,2010,8255.54
+RS213,Мачванска област,Serbia,2011,9323.42
+RS213,Мачванска област,Serbia,2012,7973.67
+RS213,Мачванска област,Serbia,2013,7869.39
+RS213,Мачванска област,Serbia,2014,8369.17
+RS213,Мачванска област,Serbia,2015,8566.69
+RS213,Мачванска област,Serbia,2016,8665.84
+RS213,Мачванска област,Serbia,2017,8984.01
+RS213,Мачванска област,Serbia,2018,9176.97
+RS213,Мачванска област,Serbia,2019,9335.55
+RS213,Мачванска област,Serbia,2020,9245.27
+RS213,Мачванска област,Serbia,2021,10022.81
+RS213,Мачванска област,Serbia,2022,10833.15
+RS214,Моравичка област,Serbia,2000,7587.97
+RS214,Моравичка област,Serbia,2001,7651.43
+RS214,Моравичка област,Serbia,2002,7674.99
+RS214,Моравичка област,Serbia,2003,7827.21
+RS214,Моравичка област,Serbia,2004,8373.28
+RS214,Моравичка област,Serbia,2005,9190.43
+RS214,Моравичка област,Serbia,2006,9901.86
+RS214,Моравичка област,Serbia,2007,10304.9
+RS214,Моравичка област,Serbia,2008,11017.5
+RS214,Моравичка област,Serbia,2009,10503.03
+RS214,Моравичка област,Serbia,2010,10498.89
+RS214,Моравичка област,Serbia,2011,9937.15
+RS214,Моравичка област,Serbia,2012,10427.74
+RS214,Моравичка област,Serbia,2013,10663.99
+RS214,Моравичка област,Serbia,2014,11088.47
+RS214,Моравичка област,Serbia,2015,11373.63
+RS214,Моравичка област,Serbia,2016,11958.08
+RS214,Моравичка област,Serbia,2017,12784.72
+RS214,Моравичка област,Serbia,2018,13054.36
+RS214,Моравичка област,Serbia,2019,13158.05
+RS214,Моравичка област,Serbia,2020,13174.42
+RS214,Моравичка област,Serbia,2021,14158.27
+RS214,Моравичка област,Serbia,2022,15330.83
+RS215,Поморавска област,Serbia,2000,6084.89
+RS215,Поморавска област,Serbia,2001,6696.62
+RS215,Поморавска област,Serbia,2002,7143.45
+RS215,Поморавска област,Serbia,2003,7627.15
+RS215,Поморавска област,Serbia,2004,7179.17
+RS215,Поморавска област,Serbia,2005,8117.5
+RS215,Поморавска област,Serbia,2006,7972.38
+RS215,Поморавска област,Serbia,2007,8711.94
+RS215,Поморавска област,Serbia,2008,8870.87
+RS215,Поморавска област,Serbia,2009,9113.61
+RS215,Поморавска област,Serbia,2010,8873.41
+RS215,Поморавска област,Serbia,2011,8798.62
+RS215,Поморавска област,Serbia,2012,8590.09
+RS215,Поморавска област,Serbia,2013,8369.17
+RS215,Поморавска област,Serbia,2014,9115.94
+RS215,Поморавска област,Serbia,2015,8652.51
+RS215,Поморавска област,Serbia,2016,8712.21
+RS215,Поморавска област,Serbia,2017,8745.7
+RS215,Поморавска област,Serbia,2018,9016.25
+RS215,Поморавска област,Serbia,2019,9966.32
+RS215,Поморавска област,Serbia,2020,9824.99
+RS215,Поморавска област,Serbia,2021,11455.9
+RS215,Поморавска област,Serbia,2022,12580.49
+RS216,Расинска област,Serbia,2000,7231.87
+RS216,Расинска област,Serbia,2001,6817.05
+RS216,Расинска област,Serbia,2002,6427.88
+RS216,Расинска област,Serbia,2003,6653.48
+RS216,Расинска област,Serbia,2004,6820.61
+RS216,Расинска област,Serbia,2005,6758.96
+RS216,Расинска област,Serbia,2006,7026.01
+RS216,Расинска област,Serbia,2007,7611.74
+RS216,Расинска област,Serbia,2008,7745.0
+RS216,Расинска област,Serbia,2009,7700.71
+RS216,Расинска област,Serbia,2010,7806.75
+RS216,Расинска област,Serbia,2011,8002.09
+RS216,Расинска област,Serbia,2012,7614.36
+RS216,Расинска област,Serbia,2013,7598.44
+RS216,Расинска област,Serbia,2014,7588.34
+RS216,Расинска област,Serbia,2015,8214.06
+RS216,Расинска област,Serbia,2016,8377.9
+RS216,Расинска област,Serbia,2017,8649.87
+RS216,Расинска област,Serbia,2018,9078.6
+RS216,Расинска област,Serbia,2019,9849.35
+RS216,Расинска област,Serbia,2020,9911.21
+RS216,Расинска област,Serbia,2021,11480.39
+RS216,Расинска област,Serbia,2022,12545.02
+RS217,Рашка област,Serbia,2000,4678.17
+RS217,Рашка област,Serbia,2001,4876.94
+RS217,Рашка област,Serbia,2002,5713.43
+RS217,Рашка област,Serbia,2003,6413.57
+RS217,Рашка област,Serbia,2004,6388.19
+RS217,Рашка област,Serbia,2005,6471.18
+RS217,Рашка област,Serbia,2006,7021.36
+RS217,Рашка област,Serbia,2007,6998.68
+RS217,Рашка област,Serbia,2008,7271.98
+RS217,Рашка област,Serbia,2009,7510.35
+RS217,Рашка област,Serbia,2010,7225.19
+RS217,Рашка област,Serbia,2011,6797.55
+RS217,Рашка област,Serbia,2012,6462.15
+RS217,Рашка област,Serbia,2013,6758.37
+RS217,Рашка област,Serbia,2014,6740.9
+RS217,Рашка област,Serbia,2015,6983.22
+RS217,Рашка област,Serbia,2016,7084.93
+RS217,Рашка област,Serbia,2017,7331.71
+RS217,Рашка област,Serbia,2018,7886.64
+RS217,Рашка област,Serbia,2019,7801.36
+RS217,Рашка област,Serbia,2020,7775.98
+RS217,Рашка област,Serbia,2021,9113.05
+RS217,Рашка област,Serbia,2022,9802.39
+RS218,Шумадијска област,Serbia,2000,5344.46
+RS218,Шумадијска област,Serbia,2001,5429.07
+RS218,Шумадијска област,Serbia,2002,5918.65
+RS218,Шумадијска област,Serbia,2003,6318.88
+RS218,Шумадијска област,Serbia,2004,6638.01
+RS218,Шумадијска област,Serbia,2005,7700.42
+RS218,Шумадијска област,Serbia,2006,7768.13
+RS218,Шумадијска област,Serbia,2007,8645.83
+RS218,Шумадијска област,Serbia,2008,8501.49
+RS218,Шумадијска област,Serbia,2009,8481.67
+RS218,Шумадијска област,Serbia,2010,8464.82
+RS218,Шумадијска област,Serbia,2011,8800.91
+RS218,Шумадијска област,Serbia,2012,10047.94
+RS218,Шумадијска област,Serbia,2013,11351.04
+RS218,Шумадијска област,Serbia,2014,12354.87
+RS218,Шумадијска област,Serbia,2015,12605.25
+RS218,Шумадијска област,Serbia,2016,12402.54
+RS218,Шумадијска област,Serbia,2017,11917.32
+RS218,Шумадијска област,Serbia,2018,11637.0
+RS218,Шумадијска област,Serbia,2019,12335.31
+RS218,Шумадијска област,Serbia,2020,12036.53
+RS218,Шумадијска област,Serbia,2021,13038.68
+RS218,Шумадијска област,Serbia,2022,14095.29
+RS221,Борска област,Serbia,2000,6739.09
+RS221,Борска област,Serbia,2001,6554.94
+RS221,Борска област,Serbia,2002,6395.35
+RS221,Борска област,Serbia,2003,7010.78
+RS221,Борска област,Serbia,2004,6439.9
+RS221,Борска област,Serbia,2005,7405.64
+RS221,Борска област,Serbia,2006,8187.14
+RS221,Борска област,Serbia,2007,7222.73
+RS221,Борска област,Serbia,2008,7719.97
+RS221,Борска област,Serbia,2009,8585.55
+RS221,Борска област,Serbia,2010,10712.9
+RS221,Борска област,Serbia,2011,12829.7
+RS221,Борска област,Serbia,2012,12594.65
+RS221,Борска област,Serbia,2013,12052.66
+RS221,Борска област,Serbia,2014,11043.39
+RS221,Борска област,Serbia,2015,10796.53
+RS221,Борска област,Serbia,2016,11456.14
+RS221,Борска област,Serbia,2017,13178.4
+RS221,Борска област,Serbia,2018,14388.17
+RS221,Борска област,Serbia,2019,17201.36
+RS221,Борска област,Serbia,2020,19519.8
+RS221,Борска област,Serbia,2021,29422.14
+RS221,Борска област,Serbia,2022,32567.08
+RS222,Браничевска област,Serbia,2000,6824.21
+RS222,Браничевска област,Serbia,2001,7475.71
+RS222,Браничевска област,Serbia,2002,8362.92
+RS222,Браничевска област,Serbia,2003,8653.98
+RS222,Браничевска област,Serbia,2004,9024.4
+RS222,Браничевска област,Serbia,2005,9775.39
+RS222,Браничевска област,Serbia,2006,9506.2
+RS222,Браничевска област,Serbia,2007,9515.02
+RS222,Браничевска област,Serbia,2008,10163.49
+RS222,Браничевска област,Serbia,2009,11142.11
+RS222,Браничевска област,Serbia,2010,11085.61
+RS222,Браничевска област,Serbia,2011,10573.18
+RS222,Браничевска област,Serbia,2012,10040.46
+RS222,Браничевска област,Serbia,2013,11160.46
+RS222,Браничевска област,Serbia,2014,10685.97
+RS222,Браничевска област,Serbia,2015,10912.34
+RS222,Браничевска област,Serbia,2016,11178.35
+RS222,Браничевска област,Serbia,2017,11091.54
+RS222,Браничевска област,Serbia,2018,12607.57
+RS222,Браничевска област,Serbia,2019,11811.98
+RS222,Браничевска област,Serbia,2020,12277.35
+RS222,Браничевска област,Serbia,2021,13356.03
+RS222,Браничевска област,Serbia,2022,14528.83
+RS223,Зајечарска област,Serbia,2000,6046.49
+RS223,Зајечарска област,Serbia,2001,6133.72
+RS223,Зајечарска област,Serbia,2002,5648.85
+RS223,Зајечарска област,Serbia,2003,6252.45
+RS223,Зајечарска област,Serbia,2004,6506.47
+RS223,Зајечарска област,Serbia,2005,6227.02
+RS223,Зајечарска област,Serbia,2006,5946.83
+RS223,Зајечарска област,Serbia,2007,5608.65
+RS223,Зајечарска област,Serbia,2008,6418.37
+RS223,Зајечарска област,Serbia,2009,6341.64
+RS223,Зајечарска област,Serbia,2010,6176.0
+RS223,Зајечарска област,Serbia,2011,7538.55
+RS223,Зајечарска област,Serbia,2012,6997.94
+RS223,Зајечарска област,Serbia,2013,7552.71
+RS223,Зајечарска област,Serbia,2014,8371.12
+RS223,Зајечарска област,Serbia,2015,8353.36
+RS223,Зајечарска област,Serbia,2016,8147.39
+RS223,Зајечарска област,Serbia,2017,7947.57
+RS223,Зајечарска област,Serbia,2018,8468.37
+RS223,Зајечарска област,Serbia,2019,7864.58
+RS223,Зајечарска област,Serbia,2020,8367.65
+RS223,Зајечарска област,Serbia,2021,9754.45
+RS223,Зајечарска област,Serbia,2022,10791.45
+RS224,Јабланичка област,Serbia,2000,5188.84
+RS224,Јабланичка област,Serbia,2001,5055.45
+RS224,Јабланичка област,Serbia,2002,5657.53
+RS224,Јабланичка област,Serbia,2003,5843.46
+RS224,Јабланичка област,Serbia,2004,5512.6
+RS224,Јабланичка област,Serbia,2005,5157.78
+RS224,Јабланичка област,Serbia,2006,6111.15
+RS224,Јабланичка област,Serbia,2007,4828.71
+RS224,Јабланичка област,Serbia,2008,5223.54
+RS224,Јабланичка област,Serbia,2009,5400.2
+RS224,Јабланичка област,Serbia,2010,5429.74
+RS224,Јабланичка област,Serbia,2011,6189.84
+RS224,Јабланичка област,Serbia,2012,5953.67
+RS224,Јабланичка област,Serbia,2013,6238.61
+RS224,Јабланичка област,Serbia,2014,6465.84
+RS224,Јабланичка област,Serbia,2015,6656.36
+RS224,Јабланичка област,Serbia,2016,6953.28
+RS224,Јабланичка област,Serbia,2017,7113.57
+RS224,Јабланичка област,Serbia,2018,7099.46
+RS224,Јабланичка област,Serbia,2019,7760.17
+RS224,Јабланичка област,Serbia,2020,7727.18
+RS224,Јабланичка област,Serbia,2021,8933.4
+RS224,Јабланичка област,Serbia,2022,9818.05
+RS225,Нишавска област,Serbia,2000,7177.11
+RS225,Нишавска област,Serbia,2001,7716.55
+RS225,Нишавска област,Serbia,2002,8078.18
+RS225,Нишавска област,Serbia,2003,8701.31
+RS225,Нишавска област,Serbia,2004,9542.23
+RS225,Нишавска област,Serbia,2005,10134.94
+RS225,Нишавска област,Serbia,2006,10918.94
+RS225,Нишавска област,Serbia,2007,10297.26
+RS225,Нишавска област,Serbia,2008,10665.43
+RS225,Нишавска област,Serbia,2009,10442.59
+RS225,Нишавска област,Serbia,2010,10193.86
+RS225,Нишавска област,Serbia,2011,8946.27
+RS225,Нишавска област,Serbia,2012,8957.68
+RS225,Нишавска област,Serbia,2013,9183.81
+RS225,Нишавска област,Serbia,2014,9483.04
+RS225,Нишавска област,Serbia,2015,9431.25
+RS225,Нишавска област,Serbia,2016,10078.98
+RS225,Нишавска област,Serbia,2017,10475.55
+RS225,Нишавска област,Serbia,2018,11080.62
+RS225,Нишавска област,Serbia,2019,12004.08
+RS225,Нишавска област,Serbia,2020,11327.58
+RS225,Нишавска област,Serbia,2021,13183.96
+RS225,Нишавска област,Serbia,2022,14339.98
+RS226,Пиротска област,Serbia,2000,5402.55
+RS226,Пиротска област,Serbia,2001,5911.89
+RS226,Пиротска област,Serbia,2002,5696.66
+RS226,Пиротска област,Serbia,2003,5862.08
+RS226,Пиротска област,Serbia,2004,6203.09
+RS226,Пиротска област,Serbia,2005,6705.22
+RS226,Пиротска област,Serbia,2006,6500.88
+RS226,Пиротска област,Serbia,2007,6956.4
+RS226,Пиротска област,Serbia,2008,7222.97
+RS226,Пиротска област,Serbia,2009,8559.8
+RS226,Пиротска област,Serbia,2010,9150.1
+RS226,Пиротска област,Serbia,2011,9791.79
+RS226,Пиротска област,Serbia,2012,9554.47
+RS226,Пиротска област,Serbia,2013,10752.83
+RS226,Пиротска област,Serbia,2014,10640.43
+RS226,Пиротска област,Serbia,2015,12233.41
+RS226,Пиротска област,Serbia,2016,12449.71
+RS226,Пиротска област,Serbia,2017,12715.08
+RS226,Пиротска област,Serbia,2018,13404.0
+RS226,Пиротска област,Serbia,2019,13150.97
+RS226,Пиротска област,Serbia,2020,12164.34
+RS226,Пиротска област,Serbia,2021,13212.06
+RS226,Пиротска област,Serbia,2022,14608.64
+RS227,Подунавска област,Serbia,2000,4697.5
+RS227,Подунавска област,Serbia,2001,4438.47
+RS227,Подунавска област,Serbia,2002,4686.85
+RS227,Подунавска област,Serbia,2003,4405.77
+RS227,Подунавска област,Serbia,2004,4775.02
+RS227,Подунавска област,Serbia,2005,5032.02
+RS227,Подунавска област,Serbia,2006,5720.24
+RS227,Подунавска област,Serbia,2007,5455.78
+RS227,Подунавска област,Serbia,2008,5948.67
+RS227,Подунавска област,Serbia,2009,5722.73
+RS227,Подунавска област,Serbia,2010,6265.14
+RS227,Подунавска област,Serbia,2011,6938.0
+RS227,Подунавска област,Serbia,2012,6251.22
+RS227,Подунавска област,Serbia,2013,6071.73
+RS227,Подунавска област,Serbia,2014,5818.11
+RS227,Подунавска област,Serbia,2015,5681.84
+RS227,Подунавска област,Serbia,2016,5971.22
+RS227,Подунавска област,Serbia,2017,6742.21
+RS227,Подунавска област,Serbia,2018,8081.68
+RS227,Подунавска област,Serbia,2019,7051.92
+RS227,Подунавска област,Serbia,2020,8569.52
+RS227,Подунавска област,Serbia,2021,10105.24
+RS227,Подунавска област,Serbia,2022,10992.08
+RS228,Пчињска област,Serbia,2000,6810.8
+RS228,Пчињска област,Serbia,2001,6431.25
+RS228,Пчињска област,Serbia,2002,6118.74
+RS228,Пчињска област,Serbia,2003,6280.71
+RS228,Пчињска област,Serbia,2004,5555.98
+RS228,Пчињска област,Serbia,2005,5450.52
+RS228,Пчињска област,Serbia,2006,5928.59
+RS228,Пчињска област,Serbia,2007,5893.43
+RS228,Пчињска област,Serbia,2008,6073.92
+RS228,Пчињска област,Serbia,2009,5865.87
+RS228,Пчињска област,Serbia,2010,5787.15
+RS228,Пчињска област,Serbia,2011,6134.79
+RS228,Пчињска област,Serbia,2012,5925.22
+RS228,Пчињска област,Serbia,2013,5795.25
+RS228,Пчињска област,Serbia,2014,5788.6
+RS228,Пчињска област,Serbia,2015,6252.4
+RS228,Пчињска област,Serbia,2016,6237.54
+RS228,Пчињска област,Serbia,2017,6530.05
+RS228,Пчињска област,Serbia,2018,6951.41
+RS228,Пчињска област,Serbia,2019,7346.96
+RS228,Пчињска област,Serbia,2020,6989.84
+RS228,Пчињска област,Serbia,2021,8061.41
+RS228,Пчињска област,Serbia,2022,8628.23
+RS229,Топличка област,Serbia,2000,5193.14
+RS229,Топличка област,Serbia,2001,5301.02
+RS229,Топличка област,Serbia,2002,5476.83
+RS229,Топличка област,Serbia,2003,5257.49
+RS229,Топличка област,Serbia,2004,5294.11
+RS229,Топличка област,Serbia,2005,4774.3
+RS229,Топличка област,Serbia,2006,4962.79
+RS229,Топличка област,Serbia,2007,4959.35
+RS229,Топличка област,Serbia,2008,5280.67
+RS229,Топличка област,Serbia,2009,5778.74
+RS229,Топличка област,Serbia,2010,5578.6
+RS229,Топличка област,Serbia,2011,6957.55
+RS229,Топличка област,Serbia,2012,6563.49
+RS229,Топличка област,Serbia,2013,7538.66
+RS229,Топличка област,Serbia,2014,7351.31
+RS229,Топличка област,Serbia,2015,7645.5
+RS229,Топличка област,Serbia,2016,7997.95
+RS229,Топличка област,Serbia,2017,8330.36
+RS229,Топличка област,Serbia,2018,8832.65
+RS229,Топличка област,Serbia,2019,9255.53
+RS229,Топличка област,Serbia,2020,8585.6
+RS229,Топличка област,Serbia,2021,9689.41
+RS229,Топличка област,Serbia,2022,10637.52
+SI031,Pomurska,Slovenia,2000,15623.44
+SI031,Pomurska,Slovenia,2001,15996.83
+SI031,Pomurska,Slovenia,2002,16384.71
+SI031,Pomurska,Slovenia,2003,16427.12
+SI031,Pomurska,Slovenia,2004,17283.8
+SI031,Pomurska,Slovenia,2005,17603.05
+SI031,Pomurska,Slovenia,2006,18179.21
+SI031,Pomurska,Slovenia,2007,19200.81
+SI031,Pomurska,Slovenia,2008,19630.01
+SI031,Pomurska,Slovenia,2009,18135.41
+SI031,Pomurska,Slovenia,2010,18289.61
+SI031,Pomurska,Slovenia,2011,18874.18
+SI031,Pomurska,Slovenia,2012,18551.28
+SI031,Pomurska,Slovenia,2013,18600.52
+SI031,Pomurska,Slovenia,2014,19132.98
+SI031,Pomurska,Slovenia,2015,19177.22
+SI031,Pomurska,Slovenia,2016,20007.52
+SI031,Pomurska,Slovenia,2017,20854.63
+SI031,Pomurska,Slovenia,2018,21772.95
+SI031,Pomurska,Slovenia,2019,22366.23
+SI031,Pomurska,Slovenia,2020,21626.48
+SI031,Pomurska,Slovenia,2021,23178.14
+SI031,Pomurska,Slovenia,2022,23720.62
+SI032,Podravska,Slovenia,2000,18278.71
+SI032,Podravska,Slovenia,2001,18842.85
+SI032,Podravska,Slovenia,2002,19796.46
+SI032,Podravska,Slovenia,2003,19974.95
+SI032,Podravska,Slovenia,2004,20992.33
+SI032,Podravska,Slovenia,2005,21784.85
+SI032,Podravska,Slovenia,2006,23153.57
+SI032,Podravska,Slovenia,2007,24799.38
+SI032,Podravska,Slovenia,2008,25687.7
+SI032,Podravska,Slovenia,2009,23423.34
+SI032,Podravska,Slovenia,2010,23509.88
+SI032,Podravska,Slovenia,2011,23735.36
+SI032,Podravska,Slovenia,2012,22936.47
+SI032,Podravska,Slovenia,2013,22502.61
+SI032,Podravska,Slovenia,2014,23331.82
+SI032,Podravska,Slovenia,2015,23542.07
+SI032,Podravska,Slovenia,2016,24062.97
+SI032,Podravska,Slovenia,2017,24964.3
+SI032,Podravska,Slovenia,2018,25856.17
+SI032,Podravska,Slovenia,2019,26919.48
+SI032,Podravska,Slovenia,2020,25574.45
+SI032,Podravska,Slovenia,2021,27831.29
+SI032,Podravska,Slovenia,2022,28167.74
+SI033,Koroska,Slovenia,2000,18808.76
+SI033,Koroska,Slovenia,2001,19597.85
+SI033,Koroska,Slovenia,2002,19479.5
+SI033,Koroska,Slovenia,2003,19497.38
+SI033,Koroska,Slovenia,2004,20168.55
+SI033,Koroska,Slovenia,2005,21031.21
+SI033,Koroska,Slovenia,2006,21650.35
+SI033,Koroska,Slovenia,2007,23227.79
+SI033,Koroska,Slovenia,2008,23782.33
+SI033,Koroska,Slovenia,2009,20937.67
+SI033,Koroska,Slovenia,2010,21208.85
+SI033,Koroska,Slovenia,2011,22020.49
+SI033,Koroska,Slovenia,2012,21912.31
+SI033,Koroska,Slovenia,2013,21772.01
+SI033,Koroska,Slovenia,2014,22415.63
+SI033,Koroska,Slovenia,2015,23191.81
+SI033,Koroska,Slovenia,2016,23867.96
+SI033,Koroska,Slovenia,2017,24719.18
+SI033,Koroska,Slovenia,2018,26030.02
+SI033,Koroska,Slovenia,2019,26657.74
+SI033,Koroska,Slovenia,2020,24984.74
+SI033,Koroska,Slovenia,2021,26346.53
+SI033,Koroska,Slovenia,2022,26771.27
+SI034,Savinjska,Slovenia,2000,20104.73
+SI034,Savinjska,Slovenia,2001,20375.14
+SI034,Savinjska,Slovenia,2002,21366.4
+SI034,Savinjska,Slovenia,2003,21610.43
+SI034,Savinjska,Slovenia,2004,22595.79
+SI034,Savinjska,Slovenia,2005,23581.83
+SI034,Savinjska,Slovenia,2006,24490.76
+SI034,Savinjska,Slovenia,2007,26260.9
+SI034,Savinjska,Slovenia,2008,27667.91
+SI034,Savinjska,Slovenia,2009,24984.13
+SI034,Savinjska,Slovenia,2010,25820.66
+SI034,Savinjska,Slovenia,2011,26263.64
+SI034,Savinjska,Slovenia,2012,25442.76
+SI034,Savinjska,Slovenia,2013,24899.98
+SI034,Savinjska,Slovenia,2014,25544.38
+SI034,Savinjska,Slovenia,2015,26352.84
+SI034,Savinjska,Slovenia,2016,27028.75
+SI034,Savinjska,Slovenia,2017,28249.39
+SI034,Savinjska,Slovenia,2018,29024.64
+SI034,Savinjska,Slovenia,2019,29881.7
+SI034,Savinjska,Slovenia,2020,27826.88
+SI034,Savinjska,Slovenia,2021,30198.6
+SI034,Savinjska,Slovenia,2022,30614.96
+SI035,Zasavska,Slovenia,2000,15875.92
+SI035,Zasavska,Slovenia,2001,15850.56
+SI035,Zasavska,Slovenia,2002,15673.18
+SI035,Zasavska,Slovenia,2003,15622.73
+SI035,Zasavska,Slovenia,2004,16147.6
+SI035,Zasavska,Slovenia,2005,16894.88
+SI035,Zasavska,Slovenia,2006,17278.92
+SI035,Zasavska,Slovenia,2007,18057.0
+SI035,Zasavska,Slovenia,2008,18722.94
+SI035,Zasavska,Slovenia,2009,17022.58
+SI035,Zasavska,Slovenia,2010,17404.91
+SI035,Zasavska,Slovenia,2011,17296.93
+SI035,Zasavska,Slovenia,2012,16276.94
+SI035,Zasavska,Slovenia,2013,16081.66
+SI035,Zasavska,Slovenia,2014,15868.08
+SI035,Zasavska,Slovenia,2015,15463.73
+SI035,Zasavska,Slovenia,2016,15732.91
+SI035,Zasavska,Slovenia,2017,16224.54
+SI035,Zasavska,Slovenia,2018,16786.87
+SI035,Zasavska,Slovenia,2019,17478.31
+SI035,Zasavska,Slovenia,2020,17042.71
+SI035,Zasavska,Slovenia,2021,18142.25
+SI035,Zasavska,Slovenia,2022,18638.25
+SI036,Posavska,Slovenia,2000,18854.02
+SI036,Posavska,Slovenia,2001,19297.15
+SI036,Posavska,Slovenia,2002,20246.79
+SI036,Posavska,Slovenia,2003,19316.26
+SI036,Posavska,Slovenia,2004,20161.19
+SI036,Posavska,Slovenia,2005,21435.76
+SI036,Posavska,Slovenia,2006,22147.35
+SI036,Posavska,Slovenia,2007,23696.97
+SI036,Posavska,Slovenia,2008,24626.4
+SI036,Posavska,Slovenia,2009,22859.79
+SI036,Posavska,Slovenia,2010,23172.19
+SI036,Posavska,Slovenia,2011,23592.89
+SI036,Posavska,Slovenia,2012,22950.16
+SI036,Posavska,Slovenia,2013,22804.0
+SI036,Posavska,Slovenia,2014,23389.49
+SI036,Posavska,Slovenia,2015,23909.77
+SI036,Posavska,Slovenia,2016,24609.17
+SI036,Posavska,Slovenia,2017,25630.62
+SI036,Posavska,Slovenia,2018,26652.39
+SI036,Posavska,Slovenia,2019,27921.58
+SI036,Posavska,Slovenia,2020,27540.22
+SI036,Posavska,Slovenia,2021,28933.56
+SI036,Posavska,Slovenia,2022,27047.45
+SI037,Jugovzhodna Slovenija,Slovenia,2000,21906.1
+SI037,Jugovzhodna Slovenija,Slovenia,2001,22271.53
+SI037,Jugovzhodna Slovenija,Slovenia,2002,23112.49
+SI037,Jugovzhodna Slovenija,Slovenia,2003,23587.13
+SI037,Jugovzhodna Slovenija,Slovenia,2004,24992.82
+SI037,Jugovzhodna Slovenija,Slovenia,2005,25393.4
+SI037,Jugovzhodna Slovenija,Slovenia,2006,27428.0
+SI037,Jugovzhodna Slovenija,Slovenia,2007,29288.52
+SI037,Jugovzhodna Slovenija,Slovenia,2008,29955.77
+SI037,Jugovzhodna Slovenija,Slovenia,2009,26755.01
+SI037,Jugovzhodna Slovenija,Slovenia,2010,27253.1
+SI037,Jugovzhodna Slovenija,Slovenia,2011,27261.59
+SI037,Jugovzhodna Slovenija,Slovenia,2012,26114.23
+SI037,Jugovzhodna Slovenija,Slovenia,2013,25935.77
+SI037,Jugovzhodna Slovenija,Slovenia,2014,26579.79
+SI037,Jugovzhodna Slovenija,Slovenia,2015,27173.13
+SI037,Jugovzhodna Slovenija,Slovenia,2016,27730.97
+SI037,Jugovzhodna Slovenija,Slovenia,2017,30081.07
+SI037,Jugovzhodna Slovenija,Slovenia,2018,31483.21
+SI037,Jugovzhodna Slovenija,Slovenia,2019,32997.33
+SI037,Jugovzhodna Slovenija,Slovenia,2020,31343.15
+SI037,Jugovzhodna Slovenija,Slovenia,2021,32726.94
+SI037,Jugovzhodna Slovenija,Slovenia,2022,32411.96
+SI038,Primorsko-notranjska,Slovenia,2000,18117.94
+SI038,Primorsko-notranjska,Slovenia,2001,18033.36
+SI038,Primorsko-notranjska,Slovenia,2002,18534.22
+SI038,Primorsko-notranjska,Slovenia,2003,18582.85
+SI038,Primorsko-notranjska,Slovenia,2004,19221.05
+SI038,Primorsko-notranjska,Slovenia,2005,19505.81
+SI038,Primorsko-notranjska,Slovenia,2006,20380.54
+SI038,Primorsko-notranjska,Slovenia,2007,21942.23
+SI038,Primorsko-notranjska,Slovenia,2008,22520.33
+SI038,Primorsko-notranjska,Slovenia,2009,20665.07
+SI038,Primorsko-notranjska,Slovenia,2010,20252.7
+SI038,Primorsko-notranjska,Slovenia,2011,20153.32
+SI038,Primorsko-notranjska,Slovenia,2012,19260.24
+SI038,Primorsko-notranjska,Slovenia,2013,19407.99
+SI038,Primorsko-notranjska,Slovenia,2014,20202.39
+SI038,Primorsko-notranjska,Slovenia,2015,21272.98
+SI038,Primorsko-notranjska,Slovenia,2016,22025.33
+SI038,Primorsko-notranjska,Slovenia,2017,22367.47
+SI038,Primorsko-notranjska,Slovenia,2018,23066.04
+SI038,Primorsko-notranjska,Slovenia,2019,23021.44
+SI038,Primorsko-notranjska,Slovenia,2020,21702.18
+SI038,Primorsko-notranjska,Slovenia,2021,24188.04
+SI038,Primorsko-notranjska,Slovenia,2022,24036.79
+SI041,Osrednjeslovenska,Slovenia,2000,30876.01
+SI041,Osrednjeslovenska,Slovenia,2001,32134.94
+SI041,Osrednjeslovenska,Slovenia,2002,33157.74
+SI041,Osrednjeslovenska,Slovenia,2003,35211.0
+SI041,Osrednjeslovenska,Slovenia,2004,36605.96
+SI041,Osrednjeslovenska,Slovenia,2005,38155.14
+SI041,Osrednjeslovenska,Slovenia,2006,40566.61
+SI041,Osrednjeslovenska,Slovenia,2007,42879.93
+SI041,Osrednjeslovenska,Slovenia,2008,43571.55
+SI041,Osrednjeslovenska,Slovenia,2009,40537.05
+SI041,Osrednjeslovenska,Slovenia,2010,40394.23
+SI041,Osrednjeslovenska,Slovenia,2011,40442.55
+SI041,Osrednjeslovenska,Slovenia,2012,39575.48
+SI041,Osrednjeslovenska,Slovenia,2013,38848.04
+SI041,Osrednjeslovenska,Slovenia,2014,39629.74
+SI041,Osrednjeslovenska,Slovenia,2015,40182.48
+SI041,Osrednjeslovenska,Slovenia,2016,41583.92
+SI041,Osrednjeslovenska,Slovenia,2017,43207.7
+SI041,Osrednjeslovenska,Slovenia,2018,45113.18
+SI041,Osrednjeslovenska,Slovenia,2019,46256.84
+SI041,Osrednjeslovenska,Slovenia,2020,45242.52
+SI041,Osrednjeslovenska,Slovenia,2021,49534.53
+SI041,Osrednjeslovenska,Slovenia,2022,50336.17
+SI042,Gorenjska,Slovenia,2000,19593.1
+SI042,Gorenjska,Slovenia,2001,20425.4
+SI042,Gorenjska,Slovenia,2002,20953.4
+SI042,Gorenjska,Slovenia,2003,21356.3
+SI042,Gorenjska,Slovenia,2004,22296.57
+SI042,Gorenjska,Slovenia,2005,22715.71
+SI042,Gorenjska,Slovenia,2006,23378.02
+SI042,Gorenjska,Slovenia,2007,25042.27
+SI042,Gorenjska,Slovenia,2008,25468.39
+SI042,Gorenjska,Slovenia,2009,22443.34
+SI042,Gorenjska,Slovenia,2010,23011.84
+SI042,Gorenjska,Slovenia,2011,23298.19
+SI042,Gorenjska,Slovenia,2012,22828.27
+SI042,Gorenjska,Slovenia,2013,23350.61
+SI042,Gorenjska,Slovenia,2014,24483.1
+SI042,Gorenjska,Slovenia,2015,25178.34
+SI042,Gorenjska,Slovenia,2016,25797.68
+SI042,Gorenjska,Slovenia,2017,27463.14
+SI042,Gorenjska,Slovenia,2018,28761.73
+SI042,Gorenjska,Slovenia,2019,29495.85
+SI042,Gorenjska,Slovenia,2020,26367.23
+SI042,Gorenjska,Slovenia,2021,27898.24
+SI042,Gorenjska,Slovenia,2022,30366.69
+SI043,Goriska,Slovenia,2000,21554.91
+SI043,Goriska,Slovenia,2001,22228.05
+SI043,Goriska,Slovenia,2002,22811.93
+SI043,Goriska,Slovenia,2003,23054.37
+SI043,Goriska,Slovenia,2004,23644.39
+SI043,Goriska,Slovenia,2005,24485.11
+SI043,Goriska,Slovenia,2006,25483.58
+SI043,Goriska,Slovenia,2007,27993.2
+SI043,Goriska,Slovenia,2008,28727.67
+SI043,Goriska,Slovenia,2009,26047.04
+SI043,Goriska,Slovenia,2010,26060.06
+SI043,Goriska,Slovenia,2011,25897.74
+SI043,Goriska,Slovenia,2012,24963.77
+SI043,Goriska,Slovenia,2013,24676.68
+SI043,Goriska,Slovenia,2014,25275.98
+SI043,Goriska,Slovenia,2015,26156.35
+SI043,Goriska,Slovenia,2016,27098.42
+SI043,Goriska,Slovenia,2017,28397.14
+SI043,Goriska,Slovenia,2018,28996.69
+SI043,Goriska,Slovenia,2019,29365.6
+SI043,Goriska,Slovenia,2020,27378.11
+SI043,Goriska,Slovenia,2021,29698.69
+SI043,Goriska,Slovenia,2022,30909.23
+SI044,Obalno-kraska,Slovenia,2000,23520.99
+SI044,Obalno-kraska,Slovenia,2001,24088.56
+SI044,Obalno-kraska,Slovenia,2002,24946.19
+SI044,Obalno-kraska,Slovenia,2003,25605.67
+SI044,Obalno-kraska,Slovenia,2004,26521.4
+SI044,Obalno-kraska,Slovenia,2005,27271.16
+SI044,Obalno-kraska,Slovenia,2006,28880.9
+SI044,Obalno-kraska,Slovenia,2007,31026.46
+SI044,Obalno-kraska,Slovenia,2008,32207.69
+SI044,Obalno-kraska,Slovenia,2009,29809.06
+SI044,Obalno-kraska,Slovenia,2010,30195.73
+SI044,Obalno-kraska,Slovenia,2011,29737.99
+SI044,Obalno-kraska,Slovenia,2012,27694.72
+SI044,Obalno-kraska,Slovenia,2013,26674.27
+SI044,Obalno-kraska,Slovenia,2014,27211.9
+SI044,Obalno-kraska,Slovenia,2015,28457.52
+SI044,Obalno-kraska,Slovenia,2016,29321.62
+SI044,Obalno-kraska,Slovenia,2017,31467.98
+SI044,Obalno-kraska,Slovenia,2018,32835.49
+SI044,Obalno-kraska,Slovenia,2019,32441.54
+SI044,Obalno-kraska,Slovenia,2020,28943.99
+SI044,Obalno-kraska,Slovenia,2021,30325.22
+SI044,Obalno-kraska,Slovenia,2022,33415.67
+XK00,Kosovo,Kosovo,2000,5166.44
+XK00,Kosovo,Kosovo,2001,5404.1
+XK00,Kosovo,Kosovo,2002,5243.56
+XK00,Kosovo,Kosovo,2003,5288.88
+XK00,Kosovo,Kosovo,2004,5013.97
+XK00,Kosovo,Kosovo,2005,5176.13
+XK00,Kosovo,Kosovo,2006,5288.79
+XK00,Kosovo,Kosovo,2007,5643.48
+XK00,Kosovo,Kosovo,2008,5674.92
+XK00,Kosovo,Kosovo,2009,5981.16
+XK00,Kosovo,Kosovo,2010,6297.46
+XK00,Kosovo,Kosovo,2011,6683.47
+XK00,Kosovo,Kosovo,2012,6740.81
+XK00,Kosovo,Kosovo,2013,7057.89
+XK00,Kosovo,Kosovo,2014,7315.69
+XK00,Kosovo,Kosovo,2015,7854.73
+XK00,Kosovo,Kosovo,2016,8342.32
+XK00,Kosovo,Kosovo,2017,8679.21
+XK00,Kosovo,Kosovo,2018,8944.58
+XK00,Kosovo,Kosovo,2019,9412.98
+XK00,Kosovo,Kosovo,2020,8904.03
+XK00,Kosovo,Kosovo,2021,9883.31
+XK00,Kosovo,Kosovo,2022,10410.99

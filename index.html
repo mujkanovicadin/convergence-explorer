@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convergence explorer: regional income in the post-Yugoslav space</title>
+<meta name="description" content="Interactive maps and convergence tests for 71 post-Yugoslav regions, 2000 to 2022, from the master's thesis of Adin Mujkanovic, Nagoya University.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css">
+<style>
+  /* shown until the Python runtime has loaded (first visit about 10 to 20 seconds, cached after) */
+  #loading { font: 16px/1.5 system-ui, sans-serif; color: #181715; max-width: 40rem; margin: 20vh auto; padding: 0 24px; }
+  #loading h1 { font-weight: 500; font-size: 28px; margin: 0 0 8px; }
+  #loading p { color: #5c5b56; margin: 0; }
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="loading">
+    <h1>Convergence explorer</h1>
+    <p>Loading the app in your browser. The first visit takes 10 to 20 seconds; later visits are faster.</p>
+  </div>
+</div>
+<script type="module">
+import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
+const files = ["app.py", "convergence.py", "data/panel.csv", "data/regions.csv", "data/regions.geojson"];
+mount(
+  {
+    requirements: ["plotly", "scipy"],
+    entrypoint: "app.py",
+    files: Object.fromEntries(files.map((f) => [f, { url: "./" + f }])),
+    streamlitConfig: {
+      "client.toolbarMode": "viewer",
+      "theme.base": "light",
+      "theme.primaryColor": "#181715",
+      "theme.backgroundColor": "#ffffff",
+      "theme.secondaryBackgroundColor": "#e8e8e3",
+      "theme.textColor": "#181715",
+    },
+  },
+  document.getElementById("root"),
+);
+</script>
+</body>
+</html>
